@@ -1,0 +1,155 @@
+  /* ============================================================
+   Model Pro — Tokens oficiales v4 (color + tipografía)
+   Fuente única de verdad. Colores tomados de la Guía de
+   Identidad Visual (zwcad-comparativa) con 3 ajustes de
+   contraste. No usar HEX sueltos: todo con var(--token).
+   Regla: ningún color nuevo fuera de este archivo. Si hace
+   falta uno, se agrega aquí con su uso documentado.
+   Modo claro = :root  ·  Secciones oscuras = .dark
+   ============================================================ */
+:root{
+  /* ---------- Neutros ---------- */
+  --white:#FFFFFF;
+  --black:#000000;
+
+  /* ---------- Marca ---------- */
+  --primary:#00B8BD;            /* turquesa de marca: iconos, líneas, acentos. No como texto sobre blanco */
+  --teal-dark:#0E8C93;          /* turquesa profundo: texto/acentos turquesa sobre claro, final de degradados */
+  --teal-light:#8AF5F0;         /* turquesa claro: acentos sobre oscuro */
+  --brand-blue:#1558C0;         /* azul CAD */
+  --blue-mid:#1F6FD6;           /* azul intermedio de botones */
+  --brand-blue-bright:#2E82F0;  /* azul luminoso: mallas, bordes, degradados */
+  --blue-light:#A9C8FF;         /* azul claro: acentos sobre oscuro */
+  --secondary:#19335E;          /* marino profundo */
+  --danger:#EE1C25;             /* rojo señal: solo alertas / fuera de tolerancia */
+  --warning-text:#955900;       /* "limitado" en tablas comparativas (texto 5.1:1 sobre su fondo) */
+  --warning:#D99A24;            /* borde/icono de "limitado" */
+  --warning-bg:#FFF1D8;         /* fondo de la etiqueta "limitado" */
+  --success:#137442;            /* "disponible" ✓ en comparativas, ahorro positivo (texto 5.2:1 sobre fondo verde) */
+  --success-bg:#E7F4EC;         /* fondo suave para estados de éxito */
+  --danger-text:#B42318;        /* "no incluido" ✗ y errores de formulario (texto 6.5:1) */
+  --danger-bg:#FCEEEE;          /* fondo suave para estados de error */
+  --accent:var(--danger);       /* alias heredado; no usar en código nuevo */
+
+  /* ---------- Color por producto (SOLO acento: eyebrow, borde sup., línea de acento, chip) ----------
+     Regla: el color del producto nunca rellena un botón ni un título completo.
+     Botones y títulos siempre con los degradados de marca (--grad-btn-* / --grad-text-*).
+     El turquesa (--primary) es exclusivo de Model Pro: ningún producto lo usa. */
+  --zwcad:#1E88F5;                 /* ZWCAD — azul claro */
+  --zwcad-grad:linear-gradient(120deg,#9BD2FF,#3B9EFF);
+  --zw3d:#0B4FC0;                  /* ZW3D — azul eléctrico profundo (no negro) */
+  --zw3d-grad:linear-gradient(120deg,#2E72E8,#0B4FC0);
+  --zw3d-tick:#87BA40;             /* verde lima del logo ZW3D, solo micro-acento */
+  --shining:#0073FF;               /* SHINING 3D — azul eléctrico oficial (PANTONE 2727 C) */
+  --shining-grad:linear-gradient(120deg,#2E8BFF,#0073FF 55%,#00337A);
+  --geo-dx:#C8102E;                /* Geomagic Design X — rojo carmín (distinto a --danger) */
+  --geo-cx:#2E7D0E;                /* Geomagic Control X — verde bosque */
+  /* líneas de acento de contraste: el azul de marca ENMARCA el color del producto */
+  --accent-dx:linear-gradient(90deg,#2E82F0,#C8102E 60%,#2E82F0);
+  --accent-cx:linear-gradient(90deg,#2E82F0,#2E7D0E 60%,#2E82F0);
+
+  /* ---------- SERVICIOS (familia cálida: distingue servicios de los azules del software) ----------
+     Mismo criterio: solo acento (eyebrow, borde, chip, palabra clave del título). Botones = marca.
+     Naranja vivo, distinto del ámbar de --warning y del rojo de --danger. */
+  --svc:#F26A1B;                   /* naranja principal de servicios */
+  --svc-strong:#C2410C;            /* naranja quemado para texto sobre claro */
+  --svc-soft:#FF922B;              /* naranja claro */
+  --svc-grad:linear-gradient(120deg,#FF922B,#F26A1B 55%,#C2410C);
+  --title-svc:linear-gradient(90deg,#1558C0,#F26A1B);  /* título azul→naranja (palabra clave) */
+
+  /* ---------- Fondos claros ---------- */
+  --background:#FFFFFF;
+  --card:#FFFFFF;
+  --bg-blanco-azulado:#F8FBFF;
+  --bg-claro:#F7FAFF;
+  --bg-azul-claro:#EAF3FF;
+  --bg-azul-suave:#EDF5FF;
+  --bg-turquesa-suave:#D9F3F0;
+  --grad-bg-light:linear-gradient(115deg,#FFFFFF 0%,#F7FAFF 48%,#EAF3FF 100%);
+  --border:#DCE6F2;
+  --border-2:#D6E3F1;
+  --border-3:#C9D9EB;
+
+  /* ---------- Fondos oscuros ---------- */
+  --dark-bg:#16305A;
+  --dark-transicion:#1C3C68;
+  --dark-surface:#1B3A66;
+  --dark-elevated:#244a7d;
+  --dark-deep-1:#123A70;
+  --dark-deep-2:#17477D;
+  --grad-bg-dark:linear-gradient(125deg,#16305A 0%,#1C3C68 58%,#1B3A66 100%);
+  --glow-azul:rgba(46,130,240,.18);
+  --glow-turquesa:rgba(0,184,189,.12);
+  /* Fondo único de secciones/paneles oscuros (Te acompañamos, CTA final…) */
+  --bg-dark-section:radial-gradient(60% 80% at 82% 22%,color-mix(in srgb,#00B8BD 22%,transparent),transparent 60%),radial-gradient(54% 66% at 0% 100%,color-mix(in srgb,#1558C0 55%,transparent),transparent 70%),linear-gradient(125deg,color-mix(in srgb,#1B3A66 70%,#0a1830),#1B3A66 55%,color-mix(in srgb,#1B3A66 62%,#1558C0));
+
+  /* ---------- Texto sobre claro ---------- */
+  --foreground:#172B45;         /* texto principal */
+  --heading:#183458;            /* encabezados sólidos (H3, tarjetas) */
+  --muted-foreground:#526783;   /* descripciones (úsalo también sobre fondos azulados) */
+  --text-secondary:#64768B;     /* solo sobre blanco; sobre #EAF3FF baja a 4.2:1 */
+  --link:#0877D8;               /* enlaces y acentos */
+
+  /* ---------- Texto sobre oscuro ---------- */
+  --on-dark:#F4F6F9;
+  --on-dark-heading:#F2F7FF;
+  --on-dark-desc:#D6E7F8;
+  --on-dark-label:#8BD8FF;
+  --on-dark-muted:#8FA1B8;      /* texto atenuado sobre oscuro: pestañas inactivas, notas */
+  --on-dark-accent:#00B8BD;
+
+  /* ---------- Degradados tipográficos (solo palabra clave de H1 / H2) ---------- */
+  --grad-text-light:linear-gradient(100deg,#1558C0 0%,#2E82F0 52%,#0E8C93 100%); /* ajuste: antes terminaba en #00B8BD (2.4:1) */
+  --grad-text-dark:linear-gradient(100deg,#8AF5F0 0%,#A9C8FF 55%,#2E82F0 100%);
+  /* Regla: el título va sólido (--heading en claro, --white en oscuro) y el
+     degradado SOLO en la palabra clave: <span class="title-key">…</span> */
+
+  /* ---------- Botones ---------- */
+  --grad-btn-light:linear-gradient(120deg,#0E8C93 0%,#1163C8 55%,#1558C0 100%);  /* ajuste: antes #2E82F0/#00AEB5 con blanco (2.7:1) */
+  --grad-btn-dark:linear-gradient(110deg,#0E8C93,#1F6FD6);                        /* ajuste: antes #00AEB5→#2E82F0 */
+  --btn-shadow:0 8px 20px rgba(21,88,192,.20);
+  --btn-shadow-hover:0 12px 26px rgba(21,88,192,.30);
+  --btn-sec-bg:rgba(255,255,255,.82);
+  --btn-sec-border:#8CB8E8;
+  --btn-sec-dark-border:rgba(244,246,249,.55);
+  --btn-radius:10px;
+  --btn-min-h:48px;
+  --cta-gradient:var(--grad-btn-light);  /* alias usado por el hero */
+  --cta-glow:var(--btn-shadow);
+
+  /* ---------- Tipografía ---------- */
+  --font-head:"Plus Jakarta Sans",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --fs-eyebrow:.8125rem;
+  --fs-h1:clamp(2.25rem,1.6rem + 3vw,4rem);
+  --fs-lead:clamp(1.0625rem,1rem + .4vw,1.25rem);
+  --fs-h2:clamp(1.75rem,1.3rem + 1.8vw,2.75rem);
+  --fs-sub:clamp(1rem,.95rem + .25vw,1.125rem);
+  --fs-h3:clamp(1.125rem,1rem + .5vw,1.375rem);
+  --fs-body:clamp(1rem,.97rem + .15vw,1.0625rem);
+  --fs-small:.875rem;
+}
+
+/* Secciones oscuras: agrega class="dark" a la sección */
+.dark{
+  --background:#16305A;
+  --card:#1B3A66;
+  --foreground:#F4F6F9;
+  --heading:#F2F7FF;
+  --muted-foreground:#D6E7F8;
+  --text-secondary:#D6E7F8;
+  --link:#8BD8FF;
+  --border:rgba(255,255,255,.10);
+  /* Color por producto en oscuro (tonos más luminosos para contraste) */
+  --zwcad:#6CB8FF;  --zwcad-grad:linear-gradient(120deg,#B6E0FF,#6CB8FF);
+  --zw3d:#6A9EF0;   --zw3d-grad:linear-gradient(120deg,#6A9EF0,#2E68D8);
+  --shining:#3F97FF; --shining-grad:linear-gradient(120deg,#5AA6FF,#1E86FF 55%,#003A99);
+  --geo-dx:#FF6F78; --geo-cx:#8EDB4F;
+  --accent-dx:linear-gradient(90deg,#2E82F0,#FF6F78 60%,#2E82F0);
+  --accent-cx:linear-gradient(90deg,#2E82F0,#8EDB4F 60%,#2E82F0);
+  /* Servicios en oscuro */
+  --svc:#FF922B; --svc-strong:#FFB063; --svc-soft:#FFA94D;
+  --svc-grad:linear-gradient(120deg,#FFB063,#FF922B 55%,#F26A1B);
+  --title-svc:linear-gradient(90deg,#2E82F0,#FF922B);
+}
