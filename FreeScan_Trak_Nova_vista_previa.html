@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FreeScan Trak Nova | Sistema de escaneo 3D inalámbrico con tracking para piezas grandes | Model Pro</title>
+<meta name="description" content="Sistema FreeScan Trak Nova: escáner 3D inalámbrico con tracking, láser de gran campo de visión y fotogrametría por video, sin marcadores codificados. Demostración con tu pieza en México.">
+<!-- URL sugerida en WordPress: model-pro.com.mx/escaneres-3d/freescan-trak-nova/ -->
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Product", "name": "FreeScan Trak Nova", "alternateName": ["FreeScan Trak Nova TE Nova / UE Nova"], "brand": {"@type": "Brand", "name": "SHINING 3D"}, "category": "Sistema de escaneo 3D de metrología con tracking dinámico", "description": "Sistema inalámbrico de escaneo 3D con tracking dinámico (TE Nova), escáner láser portátil de gran campo de visión (UE Nova) y fotogrametría por video (VPG) para medir piezas de gran tamaño sin marcadores codificados."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+   Model Pro — Tokens oficiales v5 (color + tipografía + acento por producto)
+   Fuente única de verdad. Colores tomados de la Guía de
+   Identidad Visual (zwcad-comparativa) con 3 ajustes de
+   contraste. No usar HEX sueltos: todo con var(--token).
+   Regla: ningún color nuevo fuera de este archivo. Si hace
+   falta uno, se agrega aquí con su uso documentado.
+   Modo claro = :root  ·  Secciones oscuras = .dark  ·  Panel claro dentro de oscuro = .light
+   v5: fondos oscuros profundos, colores SimLab, capa de acento [data-prod] y clase .light.
+   ============================================================ */
+:root{
+  /* ---------- Neutros ---------- */
+  --white:#FFFFFF;
+  --black:#000000;
+
+  /* ---------- Marca ---------- */
+  --primary:#00B8BD;            /* turquesa de marca: iconos, líneas, acentos. No como texto sobre blanco */
+  --teal-dark:#0E8C93;          /* turquesa profundo: texto/acentos turquesa sobre claro, final de degradados */
+  --teal-light:#8AF5F0;         /* turquesa claro: acentos sobre oscuro */
+  --brand-blue:#1558C0;         /* azul CAD */
+  --blue-mid:#1F6FD6;           /* azul intermedio de botones */
+  --brand-blue-bright:#2E82F0;  /* azul luminoso: mallas, bordes, degradados */
+  --blue-light:#A9C8FF;         /* azul claro: acentos sobre oscuro */
+  --secondary:#19335E;          /* marino profundo */
+  --danger:#EE1C25;             /* rojo señal: solo alertas / fuera de tolerancia */
+  --warning-text:#955900;       /* "limitado" en tablas comparativas (texto 5.1:1 sobre su fondo) */
+  --warning:#D99A24;            /* borde/icono de "limitado" */
+  --warning-bg:#FFF1D8;         /* fondo de la etiqueta "limitado" */
+  --success:#137442;            /* "disponible" ✓ en comparativas, ahorro positivo (texto 5.2:1 sobre fondo verde) */
+  --success-bg:#E7F4EC;         /* fondo suave para estados de éxito */
+  --danger-text:#B42318;        /* "no incluido" ✗ y errores de formulario (texto 6.5:1) */
+  --danger-bg:#FCEEEE;          /* fondo suave para estados de error */
+  --accent:var(--danger);       /* alias heredado; no usar en código nuevo */
+
+  /* ---------- Color por producto (SOLO acento: eyebrow, borde sup., línea de acento, chip) ----------
+     Regla: el color del producto nunca rellena un botón ni un título completo.
+     Botones y títulos siempre con los degradados de marca (--grad-btn-* / --grad-text-*).
+     El turquesa (--primary) es exclusivo de Model Pro: ningún producto lo usa. */
+  --zwcad:#1E88F5;                 /* ZWCAD — azul claro */
+  --zwcad-grad:linear-gradient(120deg,#9BD2FF,#3B9EFF);
+  --zw3d:#0B4FC0;                  /* ZW3D — azul eléctrico profundo (no negro) */
+  --zw3d-grad:linear-gradient(120deg,#2E72E8,#0B4FC0);
+  --zw3d-tick:#87BA40;             /* verde lima del logo ZW3D, solo micro-acento */
+  --shining:#0073FF;               /* SHINING 3D — azul eléctrico oficial (PANTONE 2727 C) */
+  --shining-grad:linear-gradient(120deg,#2E8BFF,#0073FF 55%,#00337A);
+  --geo-dx:#C8102E;                /* Geomagic Design X — rojo carmín (distinto a --danger) */
+  --geo-cx:#2E7D0E;                /* Geomagic Control X — verde bosque */
+  /* líneas de acento de contraste: el azul de marca ENMARCA el color del producto */
+  --accent-dx:linear-gradient(90deg,#2E82F0,#C8102E 60%,#2E82F0);
+  --accent-cx:linear-gradient(90deg,#2E82F0,#2E7D0E 60%,#2E82F0);
+
+  /* ---------- SERVICIOS (familia cálida: distingue servicios de los azules del software) ----------
+     Mismo criterio: solo acento (eyebrow, borde, chip, palabra clave del título). Botones = marca.
+     Naranja vivo, distinto del ámbar de --warning y del rojo de --danger. */
+  --svc:#F26A1B;                   /* naranja principal de servicios */
+  --svc-strong:#C2410C;            /* naranja quemado para texto sobre claro */
+  --svc-soft:#FF922B;              /* naranja claro */
+  --svc-grad:linear-gradient(120deg,#FF922B,#F26A1B 55%,#C2410C);
+  --title-svc:linear-gradient(90deg,#1558C0,#F26A1B);  /* título azul→naranja (palabra clave) */
+
+  /* ---------- SimLab (v5) ----------
+     VR Studio = morado · Composer = dorado. Mismo criterio de acento que los demás productos;
+     única excepción documentada: pueden RELLENAR estados de selección (pestaña activa, edición
+     destacada) con --*-solid. Botones de acción y títulos completos siguen con la marca.
+     Texto sobre claro: usar --*-text (contraste AA). --composer y #D97706 NO sirven como texto. */
+  --vr:#8B5CF6;                    /* morado eléctrico: iconos, bordes activos, glow */
+  --vr-text:#6D28D9;               /* texto/acento VR sobre claro (7.1:1) */
+  --vr-bg:#F5F3FF;                 /* fondo de iconos, chips, encabezados de tabla */
+  --vr-border:#DDD6FE;
+  --vr-title:linear-gradient(100deg,#6D28D9 0%,#8B5CF6 100%);   /* palabra clave del título */
+  --vr-solid:#7C3AED;  --vr-solid-2:#8B5CF6;                     /* relleno de selección */
+  --composer:#F59E0B;              /* ámbar: SOLO iconos/detalles (2.1:1, no texto) */
+  --composer-text:#B45309;         /* texto/acento Composer sobre claro (5.0:1) */
+  --composer-bg:#FFFBEB;
+  --composer-border:#FDE68A;
+  --composer-title:linear-gradient(100deg,#B45309 0%,#C2620A 100%);  /* ajuste: el original terminaba en #F59E0B (ilegible) */
+  --composer-solid:#B45309;  --composer-solid-2:#C2620A;
+
+  /* ---------- Fondos claros ---------- */
+  --background:#FFFFFF;
+  --card:#FFFFFF;
+  --bg-blanco-azulado:#F8FBFF;
+  --bg-claro:#F7FAFF;
+  --bg-azul-claro:#EAF3FF;
+  --bg-azul-suave:#EDF5FF;
+  --bg-turquesa-suave:#D9F3F0;
+  --grad-bg-light:linear-gradient(115deg,#FFFFFF 0%,#F7FAFF 48%,#EAF3FF 100%);
+  --border:#DCE6F2;
+  --border-2:#D6E3F1;
+  --border-3:#C9D9EB;
+
+  /* ---------- Fondos oscuros ---------- */
+  /* v5: fondos oscuros profundos (antes #16305A/#1C3C68/#1B3A66/#244a7d, ver paleta-tokens.v4.css) */
+  --dark-bg:#0C1422;
+  --dark-transicion:#10213A;
+  --dark-surface:#0E1B33;
+  --dark-elevated:#142D50;
+  --dark-deep-1:#123A70;
+  --dark-deep-2:#17477D;
+  --grad-bg-dark:linear-gradient(125deg,#0C1422 0%,#10213A 58%,#0E1B33 100%);
+  --glow-azul:rgba(46,130,240,.18);
+  --glow-turquesa:rgba(0,184,189,.12);
+  /* Fondo único de secciones/paneles oscuros (Te acompañamos, CTA final…) */
+  --bg-dark-section:radial-gradient(60% 80% at 82% 22%,color-mix(in srgb,#00B8BD 22%,transparent),transparent 60%),radial-gradient(54% 66% at 0% 100%,color-mix(in srgb,#1558C0 55%,transparent),transparent 70%),linear-gradient(125deg,color-mix(in srgb,#0E1B33 82%,#000),#0E1B33 55%,color-mix(in srgb,#0E1B33 62%,#1558C0));
+
+  /* ---------- Texto sobre claro ---------- */
+  --foreground:#172B45;         /* texto principal */
+  --heading:#183458;            /* encabezados sólidos (H3, tarjetas) */
+  --muted-foreground:#526783;   /* descripciones (úsalo también sobre fondos azulados) */
+  --text-secondary:#64768B;     /* solo sobre blanco; sobre #EAF3FF baja a 4.2:1 */
+  --link:#0877D8;               /* enlaces y acentos */
+
+  /* ---------- Texto sobre oscuro ---------- */
+  --on-dark:#F4F6F9;
+  --on-dark-heading:#F2F7FF;
+  --on-dark-desc:#D6E7F8;
+  --on-dark-label:#8BD8FF;
+  --on-dark-muted:#8FA1B8;      /* texto atenuado sobre oscuro: pestañas inactivas, notas */
+  --on-dark-accent:#00B8BD;
+
+  /* ---------- Degradados tipográficos (solo palabra clave de H1 / H2) ---------- */
+  --grad-text-light:linear-gradient(100deg,#1558C0 0%,#2E82F0 52%,#0E8C93 100%); /* ajuste: antes terminaba en #00B8BD (2.4:1) */
+  --grad-text-dark:linear-gradient(100deg,#8AF5F0 0%,#A9C8FF 55%,#2E82F0 100%);
+  /* Regla: el título va sólido (--heading en claro, --white en oscuro) y el
+     degradado SOLO en la palabra clave: <span class="title-key">…</span> */
+
+  /* ---------- Botones ---------- */
+  --grad-btn-light:linear-gradient(120deg,#0E8C93 0%,#1163C8 55%,#1558C0 100%);  /* ajuste: antes #2E82F0/#00AEB5 con blanco (2.7:1) */
+  --grad-btn-dark:linear-gradient(110deg,#0E8C93,#1F6FD6);                        /* ajuste: antes #00AEB5→#2E82F0 */
+  --btn-shadow:0 8px 20px rgba(21,88,192,.20);
+  --btn-shadow-hover:0 12px 26px rgba(21,88,192,.30);
+  --btn-sec-bg:rgba(255,255,255,.82);
+  --btn-sec-border:#8CB8E8;
+  --btn-sec-dark-border:rgba(244,246,249,.55);
+  --btn-radius:10px;
+  --btn-min-h:48px;
+  --cta-gradient:var(--grad-btn-light);  /* alias usado por el hero */
+  --cta-glow:var(--btn-shadow);
+
+  /* ---------- Tipografía ---------- */
+  --font-head:"Plus Jakarta Sans",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+  --fs-eyebrow:.8125rem;
+  --fs-h1:clamp(2.25rem,1.6rem + 3vw,4rem);
+  --fs-lead:clamp(1.0625rem,1rem + .4vw,1.25rem);
+  --fs-h2:clamp(1.75rem,1.3rem + 1.8vw,2.75rem);
+  --fs-sub:clamp(1rem,.95rem + .25vw,1.125rem);
+  --fs-h3:clamp(1.125rem,1rem + .5vw,1.375rem);
+  --fs-body:clamp(1rem,.97rem + .15vw,1.0625rem);
+  --fs-small:.875rem;
+}
+
+/* Secciones oscuras: agrega class="dark" a la sección */
+.dark{
+  --background:#0C1422;
+  --card:#0E1B33;
+  --foreground:#F4F6F9;
+  --heading:#F2F7FF;
+  --muted-foreground:#D6E7F8;
+  --text-secondary:#D6E7F8;
+  --link:#8BD8FF;
+  --border:rgba(255,255,255,.10);
+  /* Color por producto en oscuro (tonos más luminosos para contraste) */
+  --zwcad:#6CB8FF;  --zwcad-grad:linear-gradient(120deg,#B6E0FF,#6CB8FF);
+  --zw3d:#6A9EF0;   --zw3d-grad:linear-gradient(120deg,#6A9EF0,#2E68D8);
+  --shining:#3F97FF; --shining-grad:linear-gradient(120deg,#5AA6FF,#1E86FF 55%,#003A99);
+  --geo-dx:#FF6F78; --geo-cx:#8EDB4F;
+  --accent-dx:linear-gradient(90deg,#2E82F0,#FF6F78 60%,#2E82F0);
+  --accent-cx:linear-gradient(90deg,#2E82F0,#8EDB4F 60%,#2E82F0);
+  /* Servicios en oscuro */
+  --svc:#FF922B; --svc-strong:#FFB063; --svc-soft:#FFA94D;
+  --svc-grad:linear-gradient(120deg,#FFB063,#FF922B 55%,#F26A1B);
+  --title-svc:linear-gradient(90deg,#2E82F0,#FF922B);
+  /* SimLab en oscuro */
+  --vr-text:#C4B5FD; --vr-bg:color-mix(in srgb,#8B5CF6 16%,transparent); --vr-border:color-mix(in srgb,#8B5CF6 42%,transparent);
+  --vr-title:linear-gradient(100deg,#A78BFA 0%,#DDD6FE 100%);
+  --composer-text:#FCD34D; --composer-bg:color-mix(in srgb,#F59E0B 14%,transparent); --composer-border:color-mix(in srgb,#F59E0B 40%,transparent);
+  --composer-title:linear-gradient(100deg,#F59E0B 0%,#FDE68A 100%);
+}
+
+/* ============================================================
+   .light — panel claro DENTRO de una sección oscura (v5)
+   Regresa a los valores de :root (texto, fondos y productos).
+   ============================================================ */
+.light{
+  --background:#FFFFFF; --card:#FFFFFF; --foreground:#172B45; --heading:#183458;
+  --muted-foreground:#526783; --text-secondary:#64768B; --link:#0877D8; --border:#DCE6F2;
+  --zwcad:#1E88F5; --zwcad-grad:linear-gradient(120deg,#9BD2FF,#3B9EFF);
+  --zw3d:#0B4FC0; --zw3d-grad:linear-gradient(120deg,#2E72E8,#0B4FC0);
+  --shining:#0073FF; --shining-grad:linear-gradient(120deg,#2E8BFF,#0073FF 55%,#00337A);
+  --geo-dx:#C8102E; --geo-cx:#2E7D0E;
+  --accent-dx:linear-gradient(90deg,#2E82F0,#C8102E 60%,#2E82F0);
+  --accent-cx:linear-gradient(90deg,#2E82F0,#2E7D0E 60%,#2E82F0);
+  --svc:#F26A1B; --svc-strong:#C2410C; --svc-soft:#FF922B;
+  --svc-grad:linear-gradient(120deg,#FF922B,#F26A1B 55%,#C2410C);
+  --title-svc:linear-gradient(90deg,#1558C0,#F26A1B);
+  --vr-text:#6D28D9; --vr-bg:#F5F3FF; --vr-border:#DDD6FE; --vr-title:linear-gradient(100deg,#6D28D9 0%,#8B5CF6 100%);
+  --composer-text:#B45309; --composer-bg:#FFFBEB; --composer-border:#FDE68A; --composer-title:linear-gradient(100deg,#B45309 0%,#C2620A 100%);
+  color:var(--foreground);
+}
+
+/* ============================================================
+   ACENTO POR PRODUCTO (v5)
+   Los componentes NUNCA usan el color de un producto directo: usan --acc-*.
+   Pon data-prod="zw3d" (o zwcad, shining, design-x, control-x, servicios, vr,
+   composer) en una sección o bloque y todo lo de adentro toma ese color,
+   en claro, en oscuro (.dark) y en panel claro (.light).
+   Sin data-prod = acento de Model Pro.
+     --acc          color del producto (iconos, bordes, puntos, glow)
+     --acc-text     texto/acento legible sobre el fondo actual
+     --acc-bg       fondo suave (chips, iconos, encabezado de tabla)
+     --acc-border   borde suave
+     --acc-grad     degradado de la palabra clave (<span class="acc-key">)
+     --acc-solid / --acc-solid-2   relleno de estados de selección
+   ============================================================ */
+:root,.light{
+  --acc:var(--brand-blue-bright); --acc-text:var(--brand-blue); --acc-bg:var(--bg-azul-suave);
+  --acc-border:var(--btn-sec-border); --acc-grad:var(--grad-text-light);
+  --acc-solid:var(--brand-blue); --acc-solid-2:var(--blue-mid);
+}
+.dark{
+  --acc:var(--brand-blue-bright); --acc-text:var(--on-dark-label); --acc-bg:color-mix(in srgb,#2E82F0 16%,transparent);
+  --acc-border:color-mix(in srgb,#A9C8FF 30%,transparent); --acc-grad:var(--grad-text-dark);
+  --acc-solid:var(--brand-blue); --acc-solid-2:var(--blue-mid);
+}
+/* Se repite en .dark/.light internos para que el acento cambie de tono con el fondo */
+[data-prod="vr"],[data-prod="vr"] :is(.dark,.light){
+  --acc:var(--vr); --acc-text:var(--vr-text); --acc-bg:var(--vr-bg); --acc-border:var(--vr-border);
+  --acc-grad:var(--vr-title); --acc-solid:var(--vr-solid); --acc-solid-2:var(--vr-solid-2)}
+[data-prod="composer"],[data-prod="composer"] :is(.dark,.light){
+  --acc:var(--composer); --acc-text:var(--composer-text); --acc-bg:var(--composer-bg); --acc-border:var(--composer-border);
+  --acc-grad:var(--composer-title); --acc-solid:var(--composer-solid); --acc-solid-2:var(--composer-solid-2)}
+[data-prod="zwcad"],[data-prod="zwcad"] :is(.dark,.light){
+  --acc:var(--zwcad); --acc-text:var(--zwcad); --acc-bg:color-mix(in srgb,var(--zwcad) 10%,transparent);
+  --acc-border:color-mix(in srgb,var(--zwcad) 35%,transparent); --acc-grad:var(--zwcad-grad)}
+[data-prod="zw3d"],[data-prod="zw3d"] :is(.dark,.light){
+  --acc:var(--zw3d); --acc-text:var(--zw3d); --acc-bg:color-mix(in srgb,var(--zw3d) 10%,transparent);
+  --acc-border:color-mix(in srgb,var(--zw3d) 35%,transparent); --acc-grad:var(--zw3d-grad)}
+[data-prod="shining"],[data-prod="shining"] :is(.dark,.light){
+  --acc:var(--shining); --acc-text:var(--shining); --acc-bg:color-mix(in srgb,var(--shining) 10%,transparent);
+  --acc-border:color-mix(in srgb,var(--shining) 35%,transparent); --acc-grad:var(--shining-grad)}
+[data-prod="design-x"],[data-prod="design-x"] :is(.dark,.light){
+  --acc:var(--geo-dx); --acc-text:var(--geo-dx); --acc-bg:color-mix(in srgb,var(--geo-dx) 9%,transparent);
+  --acc-border:color-mix(in srgb,var(--geo-dx) 32%,transparent); --acc-grad:var(--accent-dx)}
+[data-prod="control-x"],[data-prod="control-x"] :is(.dark,.light){
+  --acc:var(--geo-cx); --acc-text:var(--geo-cx); --acc-bg:color-mix(in srgb,var(--geo-cx) 9%,transparent);
+  --acc-border:color-mix(in srgb,var(--geo-cx) 32%,transparent); --acc-grad:var(--accent-cx)}
+[data-prod="servicios"],[data-prod="servicios"] :is(.dark,.light){
+  --acc:var(--svc); --acc-text:var(--svc-strong); --acc-bg:color-mix(in srgb,var(--svc) 10%,transparent);
+  --acc-border:color-mix(in srgb,var(--svc) 35%,transparent); --acc-grad:var(--title-svc)}
+
+/* Palabra clave con el color del producto (equivalente a .title-key, que es el de marca) */
+.acc-key{background:var(--acc-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.17.0/dist/tabler-icons.min.css">
+<style>
+/* =========================================================
+   MODEL PRO · boceto de ficha de escáner (Combo+ Wireless)
+   Mismas variables y prefijo .mp- que el home.
+   ========================================================= */
+:root{
+  --az:var(--brand-blue); --az2:var(--brand-blue); --azlite:var(--brand-blue-bright); --azc:var(--brand-blue-bright);
+  --tq:var(--primary); --tq2:var(--on-dark-label);
+  --ink:var(--foreground); --mut:var(--muted-foreground);
+  --bg:var(--white); --bg2:var(--bg-azul-claro); --ln:var(--border);
+  --dk:var(--dark-transicion); --dk2:var(--dark-bg);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-body);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.55}
+img{max-width:100%;display:block}
+.mp-wrap{overflow-x:hidden}
+.mp-co{max-width:1200px;margin:0 auto;padding:0 32px}
+.mp-ph{background:var(--border);border:1px dashed var(--border-3);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--text-secondary);font-size:13px;text-align:center;padding:12px}
+.mp-phd{background:color-mix(in srgb,var(--white) 6%,transparent);border:1px dashed color-mix(in srgb,var(--white) 25%,transparent);border-radius:16px;display:flex;align-items:center;justify-content:center;color:var(--on-dark-muted);font-size:13px;text-align:center;padding:12px}
+.mp-ey{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--az);font-weight:700;margin:0}
+.mp-h2{font-size:clamp(22px,3.2vw,32px);font-weight:700;letter-spacing:-.02em;margin:8px 0 10px;color:var(--ink)}
+.mp-lead{color:var(--mut);font-size:16px;max-width:660px;margin:0 0 28px}
+.mp-sect{padding:64px 0}
+.mp-alt{background:var(--bg2)}
+.mp-btn{display:inline-block;background:var(--grad-btn-light);color:var(--white);border-radius:9px;padding:13px 24px;font-size:15px;font-weight:600;text-decoration:none;transition:background .15s;border:0;cursor:pointer;font-family:inherit}
+.mp-btn:hover{background:var(--az2)}
+.mp-btn-o{display:inline-block;border:1.5px solid color-mix(in srgb,var(--white) 60%,transparent);color:var(--white);border-radius:9px;padding:11px 22px;font-size:15px;font-weight:600;text-decoration:none}
+.mp-btn-o:hover{background:color-mix(in srgb,var(--white) 10%,transparent)}
+.mp-lk{color:var(--az);font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.mp-lk:hover{gap:9px;transition:gap .15s}
+:where(a,button,input,select,textarea):focus-visible{outline:2px solid var(--az);outline-offset:2px}
+
+
+/* subnav del producto (anclas) */
+.mp-pnav{position:sticky;top:68px;z-index:90;background:var(--dk);border-bottom:1px solid color-mix(in srgb,var(--white) 8%,transparent)}
+.mp-pnav .mp-co{display:flex;align-items:center;gap:26px;height:50px;overflow-x:auto;scrollbar-width:none}
+.mp-pnav .mp-co::-webkit-scrollbar{display:none}
+.mp-pnav b{color:var(--white);font-size:15px;white-space:nowrap;margin-right:auto}
+.mp-pnav a{color:var(--on-dark-desc);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}
+.mp-pnav a:hover,.mp-pnav a.on{color:var(--white);border-color:var(--tq2)}
+.mp-pnav a.mp-sub-cta{background:var(--azlite);color:var(--white);border-radius:7px;padding:6px 14px;font-weight:600;border-bottom:0;margin-left:6px}
+
+/* hero */
+.mp-hero{position:relative;color:var(--on-dark);overflow:hidden;background:var(--bg-dark-section)}
+.mp-hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 68px,color-mix(in srgb,var(--brand-blue-bright) 6%,transparent) 68px 69px)}
+.mp-hero::after{content:"";position:absolute;right:-120px;top:-100px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--brand-blue-bright) 33%,transparent),transparent 65%)}
+.mp-hero .mp-co{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 32px 60px}
+.mp-crumb{font-size:13px;color:var(--on-dark-label);margin:0 0 22px}
+.mp-crumb a{color:var(--on-dark-desc);text-decoration:none}
+.mp-badge{display:inline-block;background:color-mix(in srgb,var(--primary) 18%,transparent);color:var(--tq2);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.mp-htit{font-size:clamp(28px,3.9vw,42px);font-weight:700;line-height:1.12;letter-spacing:-.025em;margin:0 0 8px;max-width:640px}
+.mp-aka{color:var(--on-dark-desc);font-size:14px;margin:0 0 18px}
+.mp-hsub{color:var(--on-dark-desc);font-size:clamp(15px,2vw,18px);max-width:520px;margin:0 0 24px}
+.mp-hctas{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.mp-hnote{font-size:13px;color:var(--on-dark-desc);margin:18px 0 0;display:flex;align-items:center;gap:7px}
+.mp-hnote i{color:var(--tq2)}
+.mp-hvis{position:relative}
+.mp-hvis .mp-phd{height:380px}
+.mp-keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.mp-keys div{background:color-mix(in srgb,var(--white) 8%,transparent);border:1px solid color-mix(in srgb,var(--white) 16%,transparent);border-radius:12px;padding:12px 10px;text-align:center}
+.mp-keys b{display:block;font-size:24px;line-height:1.1;color:var(--on-dark)}
+.mp-keys span{font-size:12.5px;color:var(--on-dark-desc)}
+
+/* tarjetas */
+.mp-grid{display:grid;gap:18px}
+.mp-c2{grid-template-columns:repeat(2,1fr)}
+.mp-c3{grid-template-columns:repeat(3,1fr)}
+.mp-c4{grid-template-columns:repeat(4,1fr)}
+.mp-card{background:var(--white);border:1px solid var(--ln);border-radius:14px;padding:22px;box-shadow:0 2px 12px color-mix(in srgb,var(--secondary) 5%,transparent);color:inherit;text-decoration:none;display:block}
+a.mp-card{transition:transform .15s,box-shadow .15s}
+a.mp-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px color-mix(in srgb,var(--secondary) 12%,transparent)}
+.mp-ico{width:42px;height:42px;border-radius:11px;background:var(--az);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:14px}
+.mp-ct{font-weight:700;font-size:16px;margin:0 0 5px}
+.mp-cd{font-size:14px;color:var(--mut);margin:0;line-height:1.5}
+.mp-q-card .mp-ct{font-size:17px;line-height:1.3}
+.mp-more{display:flex;gap:14px;align-items:flex-start;margin-top:18px;background:var(--white);border:1px dashed var(--border-3);border-radius:14px;padding:16px 20px}
+.mp-more i{color:var(--az);font-size:22px;margin-top:2px}
+.mp-more p{margin:0;font-size:14.5px;color:var(--mut)}
+.mp-more b{color:var(--ink)}
+.mp-callout{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;margin-top:26px;background:var(--dk);color:var(--white);border-radius:16px;padding:26px 30px}
+.mp-callout .mp-big{font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.05;background:linear-gradient(120deg,var(--azc),var(--tq2));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.mp-callout .mp-big small{display:block;font-size:14px;font-weight:600;letter-spacing:0;color:var(--on-dark-muted);-webkit-text-fill-color:var(--on-dark-muted);margin-top:4px}
+.mp-callout h3{margin:0 0 6px;font-size:18px}
+.mp-callout p{margin:0;color:var(--on-dark-desc);font-size:14.5px;max-width:720px}
+.mp-tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--az);background:var(--bg2);border-radius:6px;padding:3px 9px;margin:12px 6px 0 0}
+
+/* modos de escaneo */
+.mp-modes{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.mp-mode{background:var(--white);border:1px solid var(--ln);border-radius:14px;padding:18px 16px;text-align:left}
+.mp-mode .mp-n{font-size:30px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(120deg,var(--az),var(--tq));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.mp-mode .mp-u{font-size:12px;color:var(--mut);font-weight:600;margin-bottom:8px}
+.mp-mode h3{font-size:15px;margin:0 0 5px}
+.mp-mode p{font-size:13px;color:var(--mut);margin:0;line-height:1.45}
+
+/* bloques oscuros */
+.mp-dark{background:var(--dk);color:var(--white)}
+.mp-dark .mp-ey{color:var(--tq2)}
+.mp-dark .mp-h2{color:var(--white)}
+.mp-dark .mp-lead{color:var(--on-dark-desc)}
+/* Flujo conectado · tres etapas visuales */
+.mp-flow-intro{max-width:760px;margin-bottom:34px}
+.mp-flow-intro .mp-h2{font-size:clamp(28px,4vw,40px);line-height:1.12;letter-spacing:-.035em}
+.mp-flow-intro .mp-h2 span{background:var(--grad-text-dark);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mp-flow{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px;counter-reset:flow}
+.mp-fs{position:relative;isolation:isolate;overflow:hidden;min-height:248px;padding:27px 25px 25px;border:1px solid color-mix(in srgb,var(--on-dark-label) 20%,transparent);border-radius:17px;background:linear-gradient(145deg,color-mix(in srgb,var(--dark-surface) 96%,transparent),color-mix(in srgb,var(--dark-surface) 98%,transparent));box-shadow:0 12px 30px color-mix(in srgb,var(--black) 14%,transparent);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.mp-fs::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle at 90% 8%,color-mix(in srgb,var(--brand-blue-bright) 20%,transparent),transparent 42%),radial-gradient(circle at 8% 100%,color-mix(in srgb,var(--primary) 12%,transparent),transparent 38%);opacity:.8}
+.mp-fs::after{content:"";position:absolute;left:25px;right:25px;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--teal-light),var(--brand-blue-bright),var(--primary));transform:scaleX(.28);transform-origin:left;transition:transform .35s ease}
+.mp-fs-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:27px}
+.mp-fs-num{font-size:clamp(38px,5vw,54px);font-weight:800;line-height:1;letter-spacing:-.06em;color:color-mix(in srgb,var(--blue-light) 82%,transparent)}
+.mp-fs-icon{width:48px;height:48px;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--on-dark-label) 25%,transparent);border-radius:14px;background:color-mix(in srgb,var(--white) 6%,transparent);color:var(--on-dark-label);font-size:25px;box-shadow:inset 0 0 18px color-mix(in srgb,var(--brand-blue-bright) 8%,transparent)}
+.mp-fs h3{margin:0 0 9px;font-size:19px;color:var(--on-dark-heading);letter-spacing:-.02em}
+.mp-fs p{margin:0;color:var(--on-dark-desc);font-size:14px;line-height:1.65;max-width:330px}
+.mp-fs-result{display:block;margin-top:17px;padding-top:13px;border-top:1px solid color-mix(in srgb,var(--white) 11%,transparent);color:var(--on-dark-label);font-size:12px;font-weight:700;letter-spacing:.035em}
+.mp-flow-note{position:relative;margin-top:24px;padding:17px 20px;border:1px solid color-mix(in srgb,var(--on-dark-label) 16%,transparent);border-radius:12px;background:linear-gradient(110deg,color-mix(in srgb,var(--dark-surface) 80%,transparent),color-mix(in srgb,var(--dark-surface) 72%,transparent));color:var(--on-dark-desc);font-size:13.5px;line-height:1.6}
+.mp-flow-note strong{color:var(--white)}
+.mp-flow-note a{color:var(--on-dark-label);font-weight:700;text-decoration:none}
+@media(hover:hover){
+ .mp-fs:hover{transform:translateY(-7px);border-color:color-mix(in srgb,var(--on-dark-label) 58%,transparent);box-shadow:0 20px 42px color-mix(in srgb,var(--black) 24%,transparent),0 0 25px color-mix(in srgb,var(--brand-blue-bright) 10%,transparent)}
+ .mp-fs:hover::after{transform:scaleX(1)}
+ .mp-fs:hover .mp-fs-icon{background:color-mix(in srgb,var(--brand-blue-bright) 16%,transparent);box-shadow:0 0 22px color-mix(in srgb,var(--brand-blue-bright) 18%,transparent)}
+}
+@keyframes mp-flow-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.mp-fs{animation:mp-flow-in .65s ease both}
+.mp-fs:nth-child(2){animation-delay:.12s}.mp-fs:nth-child(3){animation-delay:.24s}
+@media(max-width:980px){.mp-flow{grid-template-columns:1fr;gap:14px}.mp-fs{min-height:0;padding:23px}.mp-fs-top{margin-bottom:16px}.mp-fs p{max-width:620px}}
+@media(prefers-reduced-motion:reduce){.mp-fs,.mp-fs::after,.mp-fs-icon{animation:none!important;transition:none!important}}
+.mp-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.mp-chip{background:color-mix(in srgb,var(--white) 7%,transparent);border:1px solid color-mix(in srgb,var(--white) 16%,transparent);color:var(--on-dark-desc);border-radius:8px;padding:8px 14px;font-size:13.5px;font-weight:600}
+.mp-flow-note{margin-top:22px;font-size:14px;color:var(--on-dark-desc)}
+.mp-flow-note a{color:var(--tq2);font-weight:700;text-decoration:none}
+
+/* ¿es para ti? · tarjetas de orientación */
+.mp-fit{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.mp-yes,.mp-no{position:relative;overflow:hidden;border-radius:18px;padding:0;border:1px solid var(--border-2);background:var(--white);box-shadow:0 10px 28px color-mix(in srgb,var(--secondary) 7%,transparent)}
+.mp-yes::before,.mp-no::before{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--brand-blue) 0%,var(--brand-blue-bright) 58%,var(--primary) 100%)}
+.mp-no::before{background:linear-gradient(90deg,var(--primary) 0%,var(--brand-blue-bright) 100%)}
+.mp-fit-head{display:flex;align-items:center;gap:14px;padding:23px 24px 18px;border-bottom:1px solid var(--border)}
+.mp-fit-symbol{width:46px;height:46px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;border-radius:14px;background:var(--bg-azul-claro);color:var(--brand-blue);font-size:23px}
+.mp-no .mp-fit-symbol{background:var(--bg-turquesa-suave);color:var(--teal-dark)}
+.mp-fit-kicker{display:block;color:var(--link);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px}
+.mp-no .mp-fit-kicker{color:var(--teal-dark)}
+.mp-fit h3{margin:0;font-size:18px;line-height:1.25;color:var(--heading)}
+.mp-fit ul{margin:0;padding:8px 24px 18px;list-style:none}
+.mp-fit li{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.5;margin:0;padding:13px 0;color:var(--ink);border-bottom:1px solid var(--border)}
+.mp-fit li:last-child{border-bottom:0}
+.mp-fit li i{flex:0 0 22px;width:22px;height:22px;display:flex;align-items:center;justify-content:center;margin-top:0;border-radius:50%;font-size:14px;background:var(--bg-turquesa-suave);color:var(--teal-dark)}
+.mp-yes li i{background:var(--bg-azul-claro);color:var(--brand-blue)}
+.mp-no li i{background:var(--bg-turquesa-suave);color:var(--teal-dark)}
+.mp-no li a{color:var(--link);font-weight:700;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--link) 25%,transparent)}
+.mp-no li a:hover{border-color:var(--link)}
+
+/* Interacción tecnológica: halo, reflejo y micro movimiento */
+.mp-yes,.mp-no{isolation:isolate;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.mp-yes::after,.mp-no::after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 12% 8%,color-mix(in srgb,var(--brand-blue-bright) 13%,transparent),transparent 38%),radial-gradient(circle at 92% 88%,color-mix(in srgb,var(--primary) 11%,transparent),transparent 34%);transition:opacity .35s ease}
+.mp-yes::before,.mp-no::before{position:relative;overflow:hidden}
+.mp-yes::before,.mp-no::before{background-size:200% 100%;animation:mp-fit-scan 5s ease-in-out infinite}
+.mp-no::before{background-image:linear-gradient(90deg,var(--primary) 0%,var(--brand-blue-bright) 48%,var(--primary) 100%)}
+.mp-fit-symbol{position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.mp-fit-symbol::after{content:"";position:absolute;inset:-40%;background:linear-gradient(110deg,transparent 35%,color-mix(in srgb,var(--white) 80%,transparent) 50%,transparent 65%);transform:translateX(-130%);transition:transform .55s ease}
+.mp-fit li{transition:transform .22s ease,color .22s ease}
+.mp-fit li i{transition:transform .22s ease,box-shadow .22s ease}
+@media(hover:hover){
+  .mp-yes:hover,.mp-no:hover{transform:translateY(-7px);border-color:var(--border-3);box-shadow:0 18px 42px color-mix(in srgb,var(--brand-blue) 14%,transparent),0 0 0 1px color-mix(in srgb,var(--brand-blue-bright) 8%,transparent)}
+  .mp-yes:hover::after,.mp-no:hover::after{opacity:1}
+  .mp-yes:hover .mp-fit-symbol,.mp-no:hover .mp-fit-symbol{transform:translateY(-2px) rotate(-4deg);box-shadow:0 7px 18px color-mix(in srgb,var(--brand-blue) 16%,transparent)}
+  .mp-yes:hover .mp-fit-symbol::after,.mp-no:hover .mp-fit-symbol::after{transform:translateX(130%)}
+  .mp-fit li:hover{transform:translateX(4px);color:var(--brand-blue)}
+  .mp-fit li:hover i{transform:scale(1.12);box-shadow:0 3px 10px color-mix(in srgb,var(--brand-blue) 14%,transparent)}
+}
+@keyframes mp-fit-scan{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){
+  .mp-yes,.mp-no,.mp-fit-symbol,.mp-fit-symbol::after,.mp-fit li,.mp-fit li i{transition:none!important;animation:none!important}
+  .mp-yes::before,.mp-no::before{animation:none!important}
+}
+@media(max-width:560px){.mp-fit-head{padding:19px 18px 16px}.mp-fit ul{padding:6px 18px 14px}.mp-fit li{font-size:14px}}
+
+
+/* ¿Es para ti? · variante oscura Model Pro */
+#tamano.mp-sect{position:relative;overflow:hidden;background:radial-gradient(ellipse at 12% 18%,color-mix(in srgb,var(--brand-blue-bright) 17%,transparent),transparent 38%),radial-gradient(ellipse at 88% 82%,color-mix(in srgb,var(--primary) 12%,transparent),transparent 34%),var(--bg-dark-section)}
+#tamano .mp-ey{color:var(--teal-light)}
+#tamano .mp-h2{color:var(--on-dark-heading)}
+#tamano .mp-yes,#tamano .mp-no{background:linear-gradient(145deg,color-mix(in srgb,var(--dark-surface) 97%,transparent),color-mix(in srgb,var(--dark-bg) 98%,transparent));border-color:color-mix(in srgb,var(--blue-light) 24%,transparent);box-shadow:0 14px 34px color-mix(in srgb,var(--black) 20%,transparent)}
+#tamano .mp-yes::before{background:linear-gradient(90deg,var(--brand-blue) 0%,var(--brand-blue-bright) 58%,var(--primary) 100%)}
+#tamano .mp-no::before{background:linear-gradient(90deg,var(--primary) 0%,var(--brand-blue-bright) 100%)}
+#tamano .mp-fit-head{border-bottom-color:color-mix(in srgb,var(--blue-light) 14%,transparent)}
+#tamano .mp-fit-symbol{background:color-mix(in srgb,var(--brand-blue-bright) 16%,transparent);color:var(--blue-light)}
+#tamano .mp-no .mp-fit-symbol{background:color-mix(in srgb,var(--primary) 15%,transparent);color:var(--teal-light)}
+#tamano .mp-fit-kicker{color:var(--blue-light)}
+#tamano .mp-no .mp-fit-kicker{color:var(--teal-light)}
+#tamano .mp-fit h3{color:var(--on-dark-heading)}
+#tamano .mp-fit li{color:var(--on-dark-desc);border-bottom-color:color-mix(in srgb,var(--blue-light) 12%,transparent)}
+#tamano .mp-fit li i,#tamano .mp-yes li i{background:color-mix(in srgb,var(--brand-blue-bright) 16%,transparent);color:var(--blue-light)}
+#tamano .mp-no li i{background:color-mix(in srgb,var(--primary) 15%,transparent);color:var(--teal-light)}
+#tamano .mp-no li a{color:var(--teal-light);border-bottom-color:color-mix(in srgb,var(--teal-light) 35%,transparent)}
+#tamano .mp-no li a:hover{color:var(--teal-light);border-color:var(--teal-light)}
+#tamano .mp-yes::after,#tamano .mp-no::after{background:radial-gradient(circle at 12% 8%,color-mix(in srgb,var(--brand-blue-bright) 20%,transparent),transparent 38%),radial-gradient(circle at 92% 88%,color-mix(in srgb,var(--primary) 16%,transparent),transparent 34%)}
+@media(hover:hover){#tamano .mp-fit li:hover{color:var(--white)}}
+#tamano>.mp-co>p:last-child .mp-btn{box-shadow:0 8px 24px color-mix(in srgb,var(--primary) 16%,transparent)}
+ 
+/* Especificaciones técnicas · resumen visual y ficha desplegable */
+.mp-specs{position:relative;overflow:hidden;background:var(--grad-bg-light)}
+.mp-spec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.mp-spec-head .mp-lead{margin-bottom:0;max-width:690px}
+.mp-spec-mark{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding:9px 13px;border:1px solid var(--border-2);border-radius:999px;background:color-mix(in srgb,var(--white) 78%,transparent);color:var(--brand-blue);font-size:12px;font-weight:700}
+.mp-spec-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.mp-spec-card{position:relative;overflow:hidden;min-height:224px;padding:21px 20px 17px;border:1px solid var(--border);border-radius:16px;background:color-mix(in srgb,var(--white) 88%,transparent);box-shadow:0 8px 24px color-mix(in srgb,var(--secondary) 5.5%,transparent);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.mp-spec-card::before{content:"";position:absolute;top:-34px;right:-34px;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--brand-blue-bright) 16%,transparent) 0%,color-mix(in srgb,var(--primary) 8%,transparent) 42%,transparent 72%);opacity:.55;transform:scale(.82);transition:transform .35s ease,opacity .35s ease;pointer-events:none}
+.mp-spec-icon{width:36px;height:36px;display:grid;place-items:center;margin-bottom:17px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(135deg,var(--bg-azul-claro),var(--bg-turquesa-suave));color:var(--brand-blue);font-size:21px}
+.mp-spec-label{display:block;margin-bottom:5px;color:var(--text-secondary);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.mp-spec-card strong{display:block;color:var(--heading);font-size:clamp(27px,3vw,35px);font-weight:800;line-height:1.1;letter-spacing:-.045em}
+.mp-spec-card strong small{font-size:.56em;color:var(--brand-blue-bright)}
+.mp-spec-card p{min-height:43px;margin:8px 0 14px;color:var(--muted-foreground);font-size:13px;line-height:1.5}
+.mp-spec-foot{padding-top:11px;border-top:1px solid var(--border);color:var(--brand-blue);font-size:15px;font-weight:800}
+.mp-spec-foot span{display:block;margin-top:2px;color:var(--text-secondary);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.mp-spec-computer{display:grid;grid-template-columns:.78fr 1.6fr;gap:24px;align-items:center;margin-top:17px;padding:24px;border:1px solid var(--border-3);border-radius:17px;background:linear-gradient(120deg,var(--white) 0%,var(--bg-claro) 100%);box-shadow:0 10px 28px color-mix(in srgb,var(--secondary) 5.5%,transparent)}
+.mp-spec-computer-copy{display:flex;align-items:flex-start;gap:14px}
+.mp-spec-computer-copy .mp-spec-icon{flex:0 0 42px;margin:0}
+.mp-spec-computer-copy h3{margin:2px 0 5px;color:var(--heading);font-size:19px}
+.mp-spec-computer-copy p{margin:0;color:var(--muted-foreground);font-size:13px;line-height:1.5}
+.mp-spec-requirements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mp-spec-requirements div{padding:11px 13px;border:1px solid var(--border);border-radius:10px;background:color-mix(in srgb,var(--white) 82%,transparent)}
+.mp-spec-requirements span{display:block;margin-bottom:4px;color:var(--text-secondary);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.mp-spec-requirements b{display:block;color:var(--heading);font-size:12.5px;line-height:1.4}
+.mp-spec-details{margin-top:18px;padding:0 18px;border:1px solid var(--border);border-radius:13px;background:color-mix(in srgb,var(--white) 80%,transparent)}
+.mp-spec-details summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 2px;color:var(--brand-blue);list-style:none}
+.mp-spec-details summary::-webkit-details-marker{display:none}
+.mp-spec-details summary span{display:flex;align-items:center;gap:9px}
+.mp-spec-details[open] summary>i{transform:rotate(180deg)}
+.mp-spec-details summary>i{transition:transform .2s ease}
+.mp-spec-source{margin:12px 0 15px;color:var(--text-secondary);font-size:12px;line-height:1.5}
+@media(hover:hover){.mp-spec-card:hover{transform:translateY(-5px);border-color:var(--border-3);box-shadow:0 16px 32px color-mix(in srgb,var(--brand-blue) 11%,transparent)}.mp-spec-card:hover::before{transform:scale(1.12);opacity:1}}
+@media(max-width:980px){.mp-spec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mp-spec-computer{grid-template-columns:1fr}.mp-spec-computer-copy{align-items:center}}
+@media(max-width:560px){.mp-spec-head{align-items:flex-start;flex-direction:column;gap:12px}.mp-spec-grid{gap:11px}.mp-spec-card{min-height:215px;padding:17px 15px}.mp-spec-card strong{font-size:28px}.mp-spec-computer{padding:18px}.mp-spec-requirements{grid-template-columns:1fr}.mp-spec-details{padding:0 13px}}
+@media(prefers-reduced-motion:reduce){.mp-spec-card,.mp-spec-card::before,.mp-spec-details summary>i{transition:none!important}}
+
+/* tablas */
+.mp-tbl-wrap{overflow-x:auto;border:1px solid var(--ln);border-radius:14px;background:var(--white)}
+table.mp-tbl{width:100%;border-collapse:collapse;font-size:14.5px;min-width:520px}
+.mp-tbl th,.mp-tbl td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--ln)}
+.mp-tbl thead th{background:var(--dk);color:var(--white);font-size:13px;letter-spacing:.04em}
+.mp-tbl thead th.mp-hl{background:linear-gradient(120deg,var(--az2),var(--tq))}
+.mp-tbl td:first-child{font-weight:600;color:var(--ink);width:38%}
+.mp-tbl td.mp-hl{background:var(--bg-blanco-azulado);font-weight:600}
+.mp-tbl tr:last-child td{border-bottom:0}
+.mp-det{margin-top:18px}
+.mp-det summary{cursor:pointer;font-weight:700;color:var(--az);font-size:15px;padding:6px 0}
+.mp-det[open] summary{margin-bottom:12px}
+.mp-two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.mp-pc{background:var(--dk);color:var(--white);border-radius:16px;padding:26px}
+.mp-pc h3{margin:0 0 6px;font-size:19px}
+.mp-pc p{color:var(--on-dark-desc);font-size:14px;margin:0 0 14px}
+.mp-pc ul{margin:0 0 16px;padding:0;list-style:none}
+.mp-pc li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid color-mix(in srgb,var(--white) 10%,transparent);font-size:14px}
+.mp-pc li span{color:var(--on-dark-muted)}
+.mp-pc li b{text-align:right}
+
+/* con model pro */
+.mp-with{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:6px}
+.mp-with div{padding:4px 0}
+.mp-with i{color:var(--az);font-size:24px}
+.mp-with h4{margin:8px 0 3px;font-size:15px}
+.mp-with p{margin:0;font-size:13.5px;color:var(--mut)}
+.mp-serv{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--bg2);border:1px solid var(--ln);border-radius:14px;padding:22px 26px;margin-top:30px}
+.mp-serv p{margin:0;max-width:640px}
+.mp-serv b{display:block;font-size:17px;margin-bottom:2px}
+
+/* galería */
+.mp-gal{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.mp-gal .mp-ph{height:200px}
+.mp-gal .mp-big{grid-row:span 2;height:416px}
+
+/* FAQ */
+.mp-faq{max-width:820px;margin:0 auto}
+.mp-fq{border-bottom:1px solid var(--ln)}
+.mp-fq button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 4px;background:none;border:0;font:inherit;font-size:17px;font-weight:600;color:var(--ink);text-align:left;cursor:pointer}
+.mp-fq button:hover{color:var(--az)}
+.mp-fi{width:20px;height:20px;flex-shrink:0;color:var(--az);transition:transform .2s}
+.mp-fq.is-open .mp-fi{transform:rotate(45deg)}
+.mp-fa{max-height:0;overflow:hidden;transition:max-height .25s ease}
+.mp-fq.is-open .mp-fa{max-height:360px}
+.mp-fa p{margin:0;padding:0 4px 22px;color:var(--mut);font-size:15px;line-height:1.6;max-width:720px}
+
+/* CTA + formulario */
+.mp-cta{background:var(--grad-btn-light);color:var(--white)}
+.mp-cta .mp-co{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.mp-cta h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 10px;letter-spacing:-.02em}
+.mp-cta p{color:var(--on-dark-desc);margin:0 0 18px}
+.mp-cta ul{margin:0;padding:0;list-style:none}
+.mp-cta li{display:flex;gap:9px;align-items:center;font-size:14.5px;margin-bottom:8px;color:var(--white)}
+.mp-cta li i{color:var(--tq2);font-size:18px}
+.mp-form{background:var(--white);color:var(--ink);border-radius:16px;padding:26px;box-shadow:0 16px 40px color-mix(in srgb,var(--black) 18%,transparent)}
+.mp-form h3{margin:0 0 4px;font-size:19px}
+.mp-form .mp-sm{font-size:13px;color:var(--mut);margin:0 0 16px}
+.mp-row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mp-form label{display:block;font-size:13px;font-weight:600;margin:0 0 5px}
+.mp-form input,.mp-form select,.mp-form textarea{width:100%;font:inherit;font-size:14.5px;padding:11px 12px;border:1px solid var(--border-3);border-radius:9px;background:var(--white);color:var(--ink)}
+.mp-form textarea{min-height:84px;resize:vertical}
+.mp-fld{margin-bottom:12px}
+.mp-form .mp-btn{width:100%;margin-top:4px}
+.mp-form .mp-priv{font-size:12px;color:var(--mut);margin:10px 0 0;text-align:center}
+.mp-form .mp-priv a{color:var(--az)}
+.mp-ok{display:none;text-align:center;padding:22px 6px}
+.mp-ok i{font-size:40px;color:var(--tq)}
+.mp-ok h3{margin:8px 0 4px}
+.mp-wa{display:inline-flex;gap:8px;align-items:center;color:var(--white);font-weight:600;text-decoration:none;margin-top:6px}
+
+
+/* móvil */
+@media (max-width:980px){
+  .mp-hero .mp-co,.mp-two,.mp-cta .mp-co,.mp-fit{grid-template-columns:1fr;gap:26px}
+  .mp-callout{grid-template-columns:1fr;gap:12px}
+  .mp-c3,.mp-c4,.mp-with{grid-template-columns:1fr 1fr}
+  .mp-modes{grid-template-columns:1fr 1fr}
+  .mp-flow{grid-template-columns:1fr 1fr;row-gap:22px}
+  .mp-fs::after{display:none}
+  .mp-gal{grid-template-columns:1fr 1fr}
+  .mp-gal .mp-big{grid-column:span 2;grid-row:auto;height:240px}
+}
+@media (max-width:760px){
+  .mp-pnav b{display:none}
+  .mp-pnav{top:68px}
+}
+@media (max-width:560px){
+  .mp-co{padding-left:20px;padding-right:20px}
+  .mp-hero .mp-co{padding:36px 20px 44px}
+  .mp-sect{padding:48px 0}
+  .mp-c2,.mp-c3,.mp-c4,.mp-with,.mp-modes,.mp-flow,.mp-row2{grid-template-columns:1fr}
+  .mp-keys{grid-template-columns:1fr 1fr}
+  .mp-hvis .mp-phd{height:260px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ===== categoría escáneres ===== */
+
+.mp-guide{background:color-mix(in srgb,var(--white) 8%,transparent);border:1px solid color-mix(in srgb,var(--white) 18%,transparent);border-radius:16px;padding:22px}
+.mp-guide h2{margin:0 0 4px;font-size:18px;color:var(--white)}
+.mp-guide p{margin:0 0 12px;font-size:13px;color:var(--on-dark-desc)}
+.mp-guide a{display:flex;justify-content:space-between;gap:12px;align-items:center;text-decoration:none;color:var(--white);padding:11px 0;border-top:1px solid color-mix(in srgb,var(--white) 14%,transparent);font-size:14.5px}
+.mp-guide a span{color:var(--on-dark-desc);font-size:13px}
+.mp-guide a b{white-space:nowrap;color:var(--tq2)}
+.mp-guide a:hover b{text-decoration:underline}
+.mp-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mp-step .mp-n{font-size:13px;font-weight:700;color:var(--az);letter-spacing:.08em}
+.mp-step h3{margin:6px 0 6px;font-size:18px}
+.mp-step p{margin:0;font-size:14.5px;color:var(--mut)}
+.mp-group{margin-top:40px}
+.mp-group:first-of-type{margin-top:8px}
+.mp-group>h3{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
+.mp-group>p{margin:0 0 18px;color:var(--mut);font-size:14.5px;max-width:720px}
+.mp-sc{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--ln);border-radius:16px;padding:22px;box-shadow:0 2px 12px color-mix(in srgb,var(--secondary) 5%,transparent);position:relative}
+.mp-sc .mp-ph{height:140px;margin-bottom:16px}
+.mp-sc .mp-type{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--az);margin:0 0 4px}
+.mp-sc h4{margin:0 0 4px;font-size:20px;letter-spacing:-.01em}
+.mp-sc .mp-for{margin:0 0 14px;font-size:14.5px;color:var(--ink);font-weight:500}
+.mp-sc dl{margin:0 0 16px;font-size:13.5px}
+.mp-sc dl div{display:flex;gap:10px;justify-content:space-between;padding:8px 0;border-top:1px solid var(--ln)}
+.mp-sc dt{color:var(--mut);flex:0 0 38%}
+.mp-sc dd{margin:0;text-align:right;font-weight:600}
+.mp-sc .mp-acts{margin-top:auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.mp-sc .mp-btn{padding:10px 16px;font-size:14px}
+.mp-top-tag{position:absolute;top:14px;right:14px;background:var(--tq);color:var(--secondary);font-size:11px;font-weight:700;border-radius:999px;padding:4px 10px}
+.mp-cmp td:first-child,.mp-cmp th:first-child{position:sticky;left:0;background:var(--white);z-index:1}
+.mp-cmp thead th:first-child{background:var(--dk)}
+table.mp-cmp{min-width:980px}
+.mp-cmp td{font-size:13.5px;vertical-align:top}
+.mp-cmp td:first-child{width:150px}
+.mp-help{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:var(--dk);color:var(--white);border-radius:16px;padding:28px 32px;margin-top:30px}
+.mp-help h3{margin:0 0 6px;font-size:21px}
+.mp-help p{margin:0;color:var(--on-dark-desc);font-size:14.5px;max-width:640px}
+.mp-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+.mp-opt{position:relative}
+.mp-opt input{position:absolute;opacity:0;pointer-events:none}
+.mp-opt span{display:flex;flex-direction:column;gap:2px;border:1.5px solid var(--border-3);border-radius:10px;padding:10px 11px;font-size:13px;font-weight:700;cursor:pointer;height:100%;line-height:1.25}
+.mp-opt span small{font-weight:500;color:var(--mut);font-size:11.5px}
+.mp-opt input:checked+span{border-color:var(--az);background:var(--bg-blanco-azulado);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand-blue-bright) 15%,transparent)}
+.mp-opt input:focus-visible+span{outline:2px solid var(--az);outline-offset:2px}
+.mp-hp{position:absolute;left:-9999px}
+@media (max-width:980px){.mp-steps{grid-template-columns:1fr}.mp-help{grid-template-columns:1fr}.mp-opts{grid-template-columns:1fr}}
+
+/* ===== ficha visual v4 ===== */
+.mp-big4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.mp-big4 div{background:var(--white);border:1px solid var(--ln);border-radius:14px;padding:20px 16px;text-align:center}
+.mp-big4 i{font-size:26px;color:var(--az)}
+.mp-big4 b{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:8px 0 4px;background:linear-gradient(120deg,var(--az),var(--tq));-webkit-background-clip:text;background-clip:text;color:transparent}
+.mp-big4 span{font-size:13.5px;color:var(--mut)}
+.mp-scale{background:var(--white);border:1px solid var(--ln);border-radius:16px;padding:24px 26px}
+.mp-scale-h,.mp-scale-r{display:grid;grid-template-columns:130px repeat(4,1fr);gap:6px;align-items:center}
+.mp-scale-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);text-align:center;margin-bottom:8px}
+.mp-scale-r{margin-top:8px}
+.mp-scale-r>span{font-size:14px;font-weight:600}
+.mp-scale-r em{display:block;height:26px;border-radius:999px;background:var(--border-3);font-style:normal}
+.mp-scale-r.me>span{color:var(--az)}
+.mp-scale-r.me em{background:linear-gradient(90deg,var(--az),var(--tq));height:32px}
+.mp-vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.mp-vs>div{background:var(--white);border:1px solid var(--ln);border-radius:16px;padding:24px}
+.mp-vs>div.me{border:2px solid var(--az)}
+.mp-vs h3{margin:0 0 2px;font-size:20px}
+.mp-vs .mp-s{font-size:13px;color:var(--mut);margin:0 0 14px}
+.mp-vs dl{margin:0 0 14px}
+.mp-vs dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--ln);padding:9px 0;font-size:14px}
+.mp-vs dt{color:var(--mut)}.mp-vs dd{margin:0;font-weight:700;text-align:right}
+.mp-pick{background:var(--bg2);border-radius:10px;padding:12px 14px;font-size:14px}
+.mp-pick b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--az);margin-bottom:2px}
+/* Modos de escaneo · paneles tecnológicos con microinteracciones */
+.mp-modes2{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;perspective:1000px}
+.mp-modes2>div{--mode-accent:var(--brand-blue-bright);position:relative;isolation:isolate;overflow:hidden;min-height:174px;background:linear-gradient(155deg,var(--white) 0%,var(--bg-claro) 72%,var(--bg-azul-suave) 100%);border:1px solid var(--border-2);border-radius:16px;padding:20px 15px 18px;text-align:left;box-shadow:0 5px 16px color-mix(in srgb,var(--secondary) 4.5%,transparent);transition:transform .32s cubic-bezier(.2,.75,.25,1),border-color .32s ease,box-shadow .32s ease;animation:mp-mode-enter .65s both;animation-delay:calc(var(--mode-order,0)*90ms)}
+.mp-modes2>div:nth-child(2){--mode-accent:var(--brand-blue-bright);--mode-order:1}
+.mp-modes2>div:nth-child(3){--mode-accent:var(--primary);--mode-order:2}
+.mp-modes2>div:nth-child(4){--mode-accent:var(--brand-blue);--mode-order:3}
+.mp-modes2>div:nth-child(5){--mode-accent:var(--primary);--mode-order:4}
+.mp-modes2>div:first-child{--mode-order:0}
+.mp-modes2>div::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 85% 12%,color-mix(in srgb,var(--mode-accent) 13%,transparent),transparent 48%),linear-gradient(135deg,transparent 40%,color-mix(in srgb,var(--white) 78%,transparent) 50%,transparent 60%);background-size:auto,230% 230%;background-position:center,-130% -130%;transition:background-position .65s ease,opacity .3s ease;opacity:.8}
+.mp-modes2>div::after{content:"";position:absolute;top:auto;bottom:0;left:14px;right:14px;height:3px;border-radius:5px 5px 0 0;background:linear-gradient(90deg,var(--mode-accent),var(--primary));transform:scaleX(.38);transform-origin:left;transition:transform .35s ease}
+.mp-modes2 b{position:relative;display:block;font-size:clamp(27px,2.4vw,34px);font-weight:800;letter-spacing:-.045em;line-height:1;background:linear-gradient(115deg,var(--mode-accent),var(--primary) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mp-modes2 h3{position:relative;margin:13px 0 5px;font-size:14.5px;line-height:1.25;color:var(--heading)}
+.mp-modes2 p{position:relative;margin:0;font-size:12.5px;color:var(--muted-foreground);line-height:1.45}
+@media(hover:hover){
+ .mp-modes2>div:hover{transform:translateY(-8px) rotateX(2deg);border-color:color-mix(in srgb,var(--mode-accent) 42%,var(--border-2));box-shadow:0 16px 34px color-mix(in srgb,var(--brand-blue) 12%,transparent),0 0 0 1px color-mix(in srgb,var(--mode-accent) 10%,transparent)}
+ .mp-modes2>div:hover::before{background-position:center,130% 130%;opacity:1}
+ .mp-modes2>div:hover::after{transform:scaleX(1)}
+}
+@keyframes mp-mode-enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.mp-modes2>div{animation:none!important;transition:none!important}.mp-modes2>div::before,.mp-modes2>div::after{transition:none!important}}
+.mp-fs2{font-size:13px;color:var(--on-dark-muted)}
+@media (max-width:980px){.mp-big4{grid-template-columns:1fr 1fr}.mp-vs{grid-template-columns:1fr}.mp-modes2{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.mp-big4,.mp-modes2{grid-template-columns:1fr 1fr}.mp-scale-h,.mp-scale-r{grid-template-columns:78px repeat(4,1fr)}.mp-scale-h{font-size:10px}.mp-scale{padding:16px}}
+
+/* Acompañamiento Model Pro · composición técnica modular */
+.mp-accomp{position:relative;isolation:isolate;overflow:hidden;background:var(--grad-bg-light)}
+.mp-accomp::before{content:"";position:absolute;z-index:-1;top:0;right:0;width:42%;height:100%;background:radial-gradient(ellipse at 70% 35%,color-mix(in srgb,var(--brand-blue-bright) 9%,transparent),transparent 66%);pointer-events:none}
+.mp-accomp-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:25px}
+.mp-accomp-intro{max-width:790px}
+.mp-accomp-intro .mp-h2{font-size:clamp(29px,4vw,43px);line-height:1.1;letter-spacing:-.04em;max-width:760px}
+.mp-accomp-intro .mp-h2 span{display:inline;background:var(--grad-text-light);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mp-accomp-intro .mp-lead{max-width:680px;margin:0}
+.mp-accomp-index{position:relative;display:grid;grid-template-columns:auto auto;align-items:center;column-gap:12px;min-width:190px;padding:0 0 5px 18px;border-left:1px solid var(--border-3)}
+.mp-accomp-index-line{position:absolute;left:-2px;top:0;width:3px;height:28px;border-radius:3px;background:linear-gradient(var(--brand-blue-bright),var(--primary))}
+.mp-accomp-index b{grid-row:span 2;color:var(--brand-blue);font-size:24px;letter-spacing:-.04em}
+.mp-accomp-index small{color:var(--text-secondary);font-size:10px;line-height:1.45;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.mp-accomp-layout{display:grid;grid-template-columns:minmax(250px,.72fr) minmax(0,1.55fr);gap:16px;align-items:stretch}
+.mp-accomp-visual{position:relative;isolation:isolate;overflow:hidden;min-height:250px;border-radius:16px;background:linear-gradient(145deg,var(--dark-bg) 0%,var(--dark-transicion) 58%,var(--dark-deep-1) 100%);box-shadow:0 16px 38px color-mix(in srgb,var(--secondary) 15%,transparent)}
+.mp-accomp-visual-grid{position:absolute;inset:0;opacity:.32;background-image:linear-gradient(color-mix(in srgb,var(--on-dark-label) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--on-dark-label) 12%,transparent) 1px,transparent 1px);background-size:31px 31px;mask-image:linear-gradient(145deg,var(--black) 5%,transparent 90%)}
+.mp-accomp-visual::before{content:"";position:absolute;width:330px;height:330px;left:50%;top:43%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--brand-blue-bright) 27%,transparent),color-mix(in srgb,var(--primary) 8%,transparent) 42%,transparent 70%);filter:blur(3px)}
+.mp-accomp-orbit{position:absolute;left:50%;top:43%;width:250px;height:250px;border:1px solid color-mix(in srgb,var(--on-dark-label) 30%,transparent);border-radius:50%;transform:translate(-50%,-50%) rotate(-25deg)}
+.mp-accomp-orbit::after{content:"";position:absolute;inset:24px;border:1px dashed color-mix(in srgb,var(--on-dark-label) 28%,transparent);border-radius:50%}
+.mp-accomp-orbit.orbit-two{width:190px;height:300px;transform:translate(-50%,-50%) rotate(48deg);border-color:color-mix(in srgb,var(--primary) 35%,transparent)}
+.mp-accomp-core{position:absolute;left:50%;top:43%;width:104px;height:104px;display:grid;place-items:center;transform:translate(-50%,-50%);border:1px solid color-mix(in srgb,var(--on-dark-label) 52%,transparent);border-radius:27px;background:linear-gradient(145deg,color-mix(in srgb,var(--brand-blue-bright) 30%,transparent),color-mix(in srgb,var(--primary) 13%,transparent));box-shadow:0 0 45px color-mix(in srgb,var(--brand-blue-bright) 20%,transparent),inset 0 0 24px color-mix(in srgb,var(--on-dark-label) 10%,transparent);color:var(--teal-light);font-size:45px}
+.mp-accomp-point{position:absolute;width:9px;height:9px;border:2px solid var(--teal-light);border-radius:50%;background:var(--primary);box-shadow:0 0 15px color-mix(in srgb,var(--primary) 90%,transparent)}
+.mp-accomp-point.point-one{left:23%;top:27%}.mp-accomp-point.point-two{right:19%;top:39%}.mp-accomp-point.point-three{left:34%;bottom:29%}
+.mp-accomp-visual-label{position:absolute;left:25px;top:24px;color:var(--on-dark-desc);font-size:10px;font-weight:800;letter-spacing:.16em}
+.mp-accomp-visual-label i{display:inline-block;width:5px;height:5px;margin:0 7px 1px;border-radius:50%;background:var(--primary);box-shadow:0 0 8px var(--primary)}
+.mp-accomp-visual-caption{position:absolute;left:26px;bottom:25px;color:var(--on-dark-heading);font-size:clamp(22px,2.5vw,29px);font-weight:700;line-height:1.12;letter-spacing:-.035em}
+.mp-accomp-modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.mp-accomp-item{position:relative;overflow:hidden;min-height:0;border:1px solid var(--border-2);border-radius:14px;background:color-mix(in srgb,var(--white) 90%,transparent);box-shadow:0 7px 20px color-mix(in srgb,var(--secondary) 4.5%,transparent);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.mp-accomp-item:nth-child(1),.mp-accomp-item:nth-child(4){grid-column:1/-1}
+.mp-accomp-summary{position:relative;display:grid;grid-template-columns:28px 42px minmax(0,1fr);align-items:center;gap:12px;min-height:0;padding:16px 18px 7px}
+.mp-accomp-number{align-self:start;padding-top:5px;color:var(--text-secondary);font-size:13px;font-weight:800;letter-spacing:-.02em}
+.mp-accomp-icon{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--border);border-radius:11px;background:linear-gradient(135deg,var(--bg-azul-claro),var(--bg-turquesa-suave));color:var(--brand-blue);font-size:20px;transition:transform .3s ease,box-shadow .3s ease}
+.mp-accomp-title{display:grid;gap:4px;min-width:0}
+.mp-accomp-title small{color:var(--link);font-size:9px;font-weight:800;letter-spacing:.1em;line-height:1.3}
+.mp-accomp-title b{color:var(--heading);font-size:15px;line-height:1.3}
+.mp-accomp-body{padding:5px 18px 16px 100px}
+.mp-accomp-body p{margin:0;color:var(--muted-foreground);font-size:13px;line-height:1.6}
+.mp-accomp-icon{box-shadow:0 3px 10px color-mix(in srgb,var(--brand-blue) 7%,transparent)}
+@keyframes mp-accomp-reveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.mp-accomp-feature{grid-column:1/-1;min-height:0;background:linear-gradient(110deg,var(--white) 0%,var(--bg-claro) 72%,var(--bg-turquesa-suave) 100%)}
+.mp-accomp-feature .mp-accomp-summary{min-height:0;grid-template-columns:28px 42px minmax(0,1fr);padding:16px 18px 7px}
+.mp-accomp-feature .mp-accomp-number{font-size:13px;color:var(--brand-blue)}
+.mp-accomp-feature .mp-accomp-icon{width:42px;height:42px;font-size:20px}
+.mp-accomp-feature .mp-accomp-title b{font-size:15px}
+.mp-accomp-feature .mp-accomp-body{padding:5px 18px 16px 100px}
+.mp-accomp-service{display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:17px;margin-top:20px;padding:19px 23px;border:1px solid var(--border-3);border-radius:15px;background:linear-gradient(105deg,color-mix(in srgb,var(--white) 96%,transparent),color-mix(in srgb,var(--bg-azul-claro) 94%,transparent));box-shadow:0 6px 20px color-mix(in srgb,var(--secondary) 4%,transparent)}
+.mp-accomp-service-mark{width:46px;height:46px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,var(--bg-azul-claro),var(--bg-turquesa-suave));color:var(--brand-blue);font-size:22px}
+.mp-accomp-service div{display:grid;gap:3px}
+.mp-accomp-service div small{color:var(--link);font-size:9px;font-weight:800;letter-spacing:.12em}
+.mp-accomp-service div b{color:var(--heading);font-size:14px}
+.mp-accomp-service div p{margin:0;color:var(--muted-foreground);font-size:13px}
+.mp-accomp-service-link{display:inline-flex;align-items:center;gap:7px;color:var(--brand-blue);font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap}
+.mp-accomp-service-link:hover{gap:11px}
+@media(hover:hover){.mp-accomp-item:hover{transform:translateY(-3px);border-color:var(--border-3);box-shadow:0 13px 27px color-mix(in srgb,var(--brand-blue) 9%,transparent)}.mp-accomp-item:hover .mp-accomp-icon{box-shadow:0 5px 14px color-mix(in srgb,var(--brand-blue) 12%,transparent)}}
+@media(max-width:900px){.mp-accomp-layout{grid-template-columns:1fr}.mp-accomp-visual{min-height:250px}.mp-accomp-visual::before{top:50%}.mp-accomp-orbit,.mp-accomp-orbit.orbit-two,.mp-accomp-core{top:50%}.mp-accomp-visual-caption{font-size:24px}.mp-accomp-modules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.mp-accomp-heading{display:block}.mp-accomp-index{display:none}.mp-accomp-modules{grid-template-columns:1fr}.mp-accomp-item:nth-child(1),.mp-accomp-item:nth-child(4){grid-column:auto}.mp-accomp-summary{grid-template-columns:22px 36px minmax(0,1fr);padding:14px 14px 6px;gap:9px}.mp-accomp-feature{grid-column:auto}.mp-accomp-feature .mp-accomp-summary{min-height:0;padding:14px 14px 6px}.mp-accomp-title b{font-size:14px}.mp-accomp-feature .mp-accomp-title b{font-size:14px}.mp-accomp-body,.mp-accomp-feature .mp-accomp-body{padding:4px 14px 14px 81px}.mp-accomp-visual{min-height:250px}.mp-accomp-service{grid-template-columns:42px minmax(0,1fr);padding:16px;gap:12px}.mp-accomp-service-mark{width:40px;height:40px}.mp-accomp-service-link{grid-column:2;justify-self:start;margin-top:3px}}
+@media(prefers-reduced-motion:reduce){.mp-accomp-item,.mp-accomp-icon,.mp-accomp-service-link{animation:none!important;transition:none!important}}
+
+
+/* Formulario compartido con la página Escáneres 3D */
+#contacto{padding:86px 24px!important;background:var(--grad-bg-light)!important;color:var(--foreground)!important}
+#contacto .scanner-request-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start;gap:clamp(32px,5vw,72px);max-width:1160px;margin:0 auto}
+#contacto .scanner-request-intro{position:sticky;top:92px;align-self:start}
+#contacto .scanner-request-eyebrow{margin:0 0 14px;color:var(--link);font-size:.78rem;font-weight:800;letter-spacing:.13em}
+#contacto .scanner-request-intro h2{margin:0 0 18px;color:var(--brand-blue);letter-spacing:-.04em}
+#contacto .scanner-request-intro h2 span{background:var(--grad-text-light);-webkit-background-clip:text;background-clip:text;color:transparent}
+#contacto .scanner-request-intro>p:not(.scanner-request-eyebrow){color:var(--muted-foreground)}
+#contacto .scanner-request-intro ul{display:grid;gap:14px;list-style:none;padding:0;margin:26px 0 0}
+#contacto .scanner-request-intro li{display:flex;align-items:flex-start;gap:11px;padding:13px 15px;border:1px solid var(--border-2);border-radius:12px;background:color-mix(in srgb,var(--white) 88%,transparent);color:var(--muted-foreground);line-height:1.5;box-shadow:0 3px 10px color-mix(in srgb,var(--secondary) 4.5%,transparent)}
+#contacto .scanner-request-intro li span{display:inline-flex;flex:0 0 24px;width:24px;height:24px;align-items:center;justify-content:center;border-radius:50%;background:color-mix(in srgb,var(--primary) 13%,transparent);color:var(--link);font-weight:800}
+#contacto .scanner-request-card{padding:clamp(24px,3vw,38px);border:1px solid var(--border);border-radius:20px;background:var(--white);color:var(--foreground);box-shadow:0 18px 48px color-mix(in srgb,var(--secondary) 10%,transparent)}
+#contacto .scanner-request-question{margin:0 0 18px;color:var(--brand-blue);font-size:1.35rem;font-weight:800}
+#contacto .scanner-request-question small{display:block;margin-top:5px;color:var(--text-secondary)}
+#contacto .scanner-request-options{display:grid;gap:12px}
+#contacto .scanner-request-option{position:relative;display:flex;align-items:flex-start;gap:12px;padding:16px;border:1px solid var(--border-2);border-radius:12px;background:var(--bg-blanco-azulado);cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s}
+#contacto .scanner-request-option:has(input:checked){border-color:var(--brand-blue-bright);background:var(--bg-azul-claro);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand-blue-bright) 10%,transparent)}
+#contacto .scanner-request-option input{width:18px;height:18px;flex:0 0 18px;margin:3px 0 0;accent-color:var(--brand-blue-bright)}
+#contacto .scanner-request-option span{display:grid;gap:4px}
+#contacto .scanner-request-option b{color:var(--heading);font-size:.98rem}
+#contacto .scanner-request-option small{color:var(--text-secondary)}
+#contacto .scanner-request-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:22px}
+#contacto .scanner-request-fields[hidden],#contacto .scanner-request-submit[hidden],#contacto .scanner-request-thanks[hidden]{display:none!important}
+#contacto .scanner-request-fields label{display:flex;flex-direction:column;gap:7px;color:var(--muted-foreground);font-size:.88rem;font-weight:650}
+#contacto .scanner-request-fields input,#contacto .scanner-request-fields select,#contacto .scanner-request-fields textarea{box-sizing:border-box;width:100%;min-height:46px;padding:11px 13px;border:1px solid var(--border);border-radius:9px;background:var(--white);color:var(--foreground);font:inherit}
+#contacto .scanner-request-fields textarea{min-height:112px;resize:vertical}
+#contacto .scanner-request-fields input:focus,#contacto .scanner-request-fields select:focus,#contacto .scanner-request-fields textarea:focus{outline:2px solid color-mix(in srgb,var(--brand-blue-bright) 22%,transparent);border-color:var(--brand-blue-bright)}
+#contacto .scanner-request-fields input::placeholder,#contacto .scanner-request-fields textarea::placeholder{color:var(--text-secondary)}
+#contacto .scanner-request-full{grid-column:1/-1}
+#contacto .scanner-request-submit{margin-top:20px;text-align:center}
+#contacto .scanner-request-submit button{min-height:44px;padding:11px 28px;border:0;border-radius:10px;background:var(--grad-btn-light);color:var(--white);cursor:pointer}
+#contacto .scanner-request-submit p{margin:13px 0 0;color:var(--text-secondary);font-size:.78rem;line-height:1.5}
+#contacto .scanner-request-submit a{color:var(--brand-blue);text-decoration:underline}
+#contacto .scanner-request-error{margin:12px 0 0;color:var(--danger-text);font-size:.84rem}
+#contacto .scanner-request-thanks{padding:18px;border-radius:12px;background:var(--bg-azul-claro);color:var(--muted-foreground);line-height:1.6}
+#contacto .scanner-request-thanks h3{margin:0 0 8px;color:var(--brand-blue)}
+@media(max-width:800px){#contacto{padding:62px 20px!important}#contacto .scanner-request-grid{grid-template-columns:1fr;gap:30px}#contacto .scanner-request-intro{position:static;top:auto}}
+@media(max-width:540px){#contacto .scanner-request-fields{grid-template-columns:1fr}#contacto .scanner-request-full{grid-column:1}}
+#contacto .scanner-form-progress{display:flex;align-items:center;gap:14px;margin:0 0 24px;color:var(--link);font-size:.75rem;font-weight:800;letter-spacing:.1em}
+#contacto .scanner-form-progress-track{height:5px;flex:1;overflow:hidden;border-radius:99px;background:var(--border)}
+#contacto .scanner-form-progress-track i{display:block;width:50%;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--primary),var(--brand-blue-bright));transition:width .25s}
+#contacto .scanner-form-step[hidden]{display:none!important}
+#contacto .scanner-form-field{display:flex;flex-direction:column;gap:7px;margin-top:18px;color:var(--muted-foreground);font-size:.88rem;font-weight:650}
+#contacto .scanner-form-field select{box-sizing:border-box;width:100%;min-height:46px;padding:11px 13px;border:1px solid var(--border);border-radius:9px;background:var(--white);color:var(--foreground);font:inherit}
+#contacto .scanner-form-full{grid-column:1/-1}
+#contacto .scanner-form-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:20px}
+#contacto .scanner-form-actions button{min-height:44px;padding:11px 25px;border:0;border-radius:10px;background:var(--grad-btn-light);color:var(--white);cursor:pointer}
+#contacto .scanner-form-actions .scanner-form-back{border:1px solid var(--border);background:var(--white);color:var(--muted-foreground)}
+#contacto .scanner-request-privacy{margin:13px 0 0;color:var(--text-secondary);font-size:.78rem;text-align:center}
+#contacto .scanner-request-privacy a{color:var(--brand-blue);text-decoration:underline}
+#contacto .scanner-form-optional{font-weight:400;color:var(--text-secondary)}
+#contacto .scanner-request-fields{margin-top:18px}
+#contacto .scanner-request-card .scanner-request-question{margin-bottom:18px}
+@media(max-width:540px){#contacto .scanner-request-fields{grid-template-columns:1fr}#contacto .scanner-form-full{grid-column:1}#contacto .scanner-form-actions{justify-content:space-between}#contacto .scanner-form-actions button{padding-inline:18px}}
+#contacto .scanner-form-progress{display:none!important}
+#contacto .scanner-form-group{margin:0 0 26px;padding:0 0 24px;border-bottom:1px solid var(--border)}
+#contacto .scanner-form-group:last-of-type{margin-bottom:18px;padding-bottom:0;border-bottom:0}
+#contacto .scanner-form-section-title{margin:0 0 5px;color:var(--brand-blue);letter-spacing:-.01em}
+#contacto .scanner-form-section-description{margin:0 0 16px;color:var(--text-secondary)}
+#contacto .scanner-request-fields{margin-top:0!important}
+#contacto .scanner-request-fields>label{min-width:0}
+#contacto .scanner-request-full{grid-column:1/-1!important}
+#contacto .scanner-form-actions{justify-content:flex-start!important;margin-top:18px!important}
+#contacto .scanner-form-actions button{min-width:190px!important}
+#contacto .scanner-request-privacy{margin-top:12px!important}
+ #contacto .scanner-request-fields{grid-template-columns:1fr!important}
+#contacto .scanner-choice-fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+#contacto .scanner-choice-fieldset legend{display:block;width:100%;margin:0 0 18px;color:var(--heading);font-size:20px;font-weight:800}
+#contacto .scanner-choice-fieldset legend span{font-size:14px;font-weight:400;color:var(--text-secondary);margin-left:7px}
+#contacto .scanner-choice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#contacto .scanner-choice-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:154px;padding:20px 17px;border:1px solid var(--border-2);border-radius:18px;background:var(--white);cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s}
+#contacto .scanner-choice-card input{position:absolute;top:13px;right:13px;width:20px;height:20px;accent-color:var(--brand-blue-bright)}
+#contacto .scanner-choice-card b{padding-right:24px;color:var(--heading);font-size:16px;line-height:1.25}
+#contacto .scanner-choice-card small{color:var(--text-secondary)}
+#contacto .scanner-choice-icon{font-size:23px;line-height:1;color:var(--text-secondary);margin-bottom:5px}
+#contacto .scanner-choice-card:has(input:checked){border-color:var(--brand-blue-bright);background:var(--bg-azul-claro);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand-blue-bright) 10%,transparent)}
+#contacto .scanner-choice-hint{margin:12px 0 0;color:var(--text-secondary);font-size:13px}
+#contacto .scanner-dynamic-details{padding-top:8px}
+#contacto .scanner-form-group{margin:0 0 22px;padding:0 0 20px;border-bottom:1px solid var(--border)}
+#contacto .scanner-form-group:last-of-type{border-bottom:0}
+#contacto .scanner-form-section-title{margin:0 0 7px;color:var(--brand-blue)}
+#contacto .scanner-form-section-description{margin:0 0 14px;color:var(--text-secondary)}
+#contacto [hidden]{display:none!important}
+@media(max-width:700px){#contacto .scanner-choice-grid{grid-template-columns:1fr}#contacto .scanner-choice-card{min-height:110px}}
+
+/* Ajuste de legibilidad de textos de apoyo */
+.mp-cd,.mp-big4 span,.mp-fit li,.mp-modes2 p,.mp-spec-card p,.mp-spec-foot,.mp-flow-note,.mp-accomp-strip p,.mp-faq .mp-fa p{font-size:16px}
+.mp-with p{font-size:15px}
+.mp-accomp-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:24px}
+.mp-accomp-strip article{min-width:0;padding:18px 18px 16px;border-top:2px solid var(--az);background:var(--bg2);border-radius:0 0 12px 12px}
+.mp-accomp-strip article>span{display:block;color:var(--az);font-size:13px;font-weight:800;letter-spacing:.08em;margin-bottom:12px}
+.mp-accomp-strip b{display:block;font-size:16px;color:var(--ink);margin-bottom:6px}
+.mp-accomp-strip p{margin:0;color:var(--mut);line-height:1.5}
+@media(max-width:900px){.mp-accomp-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mp-accomp-strip{grid-template-columns:1fr;gap:12px}}
+
+
+/* Para qué sirve · identidad clara con acentos tecnológicos */
+#uso{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,var(--white) 0%,var(--bg-claro) 58%,var(--bg-azul-claro) 100%)}
+#uso::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(circle at 8% 12%,color-mix(in srgb,var(--brand-blue-bright) 9%,transparent),transparent 30%),radial-gradient(circle at 92% 82%,color-mix(in srgb,var(--primary) 8%,transparent),transparent 28%)}
+#uso .mp-ey{color:var(--brand-blue)}
+#uso .mp-h2{color:var(--foreground)}
+#uso .mp-big4{perspective:1000px}
+#uso .mp-big4>div{position:relative;isolation:isolate;overflow:hidden;min-height:172px;padding:24px 17px 21px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(155deg,var(--white) 0%,var(--bg-blanco-azulado) 72%,var(--bg-azul-suave) 100%);box-shadow:0 8px 24px color-mix(in srgb,var(--secondary) 5.5%,transparent);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+#uso .mp-big4>div::before{content:"";position:absolute;z-index:-1;top:-48px;right:-42px;width:145px;height:145px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--brand-blue-bright) 18%,transparent),color-mix(in srgb,var(--primary) 7%,transparent) 48%,transparent 72%);opacity:.7;transition:transform .4s ease,opacity .4s ease}
+#uso .mp-big4>div::after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--brand-blue),var(--brand-blue-bright),var(--primary));transform:scaleX(.2);transform-origin:left;transition:transform .35s ease}
+#uso .mp-big4 i{display:inline-grid;place-items:center;width:48px;height:48px;margin-bottom:7px;border:1px solid var(--border);border-radius:14px;background:linear-gradient(135deg,var(--bg-azul-claro),var(--bg-turquesa-suave));color:var(--brand-blue);font-size:25px;transition:transform .3s ease,box-shadow .3s ease}
+#uso .mp-big4 b{font-size:clamp(17px,1.7vw,20px);line-height:1.2;margin:5px 0 7px;background:none;color:var(--heading);-webkit-text-fill-color:currentColor;letter-spacing:-.025em}
+#uso .mp-big4 span{display:block;color:var(--muted-foreground);font-size:13.5px;line-height:1.5}
+@media(hover:hover){
+ #uso .mp-big4>div:hover{transform:translateY(-7px);border-color:var(--border-3);box-shadow:0 18px 38px color-mix(in srgb,var(--brand-blue) 12%,transparent),0 0 0 1px color-mix(in srgb,var(--brand-blue-bright) 7%,transparent)}
+ #uso .mp-big4>div:hover::before{transform:scale(1.2);opacity:1}
+ #uso .mp-big4>div:hover::after{transform:scaleX(1)}
+ #uso .mp-big4>div:hover i{transform:translateY(-3px) rotate(-5deg);box-shadow:0 8px 18px color-mix(in srgb,var(--brand-blue) 14%,transparent)}
+}
+@media(max-width:980px){#uso .mp-big4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#uso .mp-big4{grid-template-columns:1fr}#uso .mp-big4>div{min-height:0}}
+@media(prefers-reduced-motion:reduce){#uso .mp-big4>div,#uso .mp-big4>div::before,#uso .mp-big4>div::after,#uso .mp-big4 i{transition:none!important}}
+
+
+/* Aviso de precisión · integrado a la plantilla clara de #uso */
+#uso .mp-callout{position:relative;isolation:isolate;overflow:hidden;grid-template-columns:minmax(170px,auto) 1fr;gap:28px;margin-top:26px;padding:26px 30px;border:1px solid var(--border);border-left:4px solid var(--brand-blue-bright);border-radius:16px;background:linear-gradient(115deg,var(--bg-claro) 0%,var(--white) 58%,var(--bg-turquesa-suave) 100%);box-shadow:0 10px 28px color-mix(in srgb,var(--secondary) 6.5%,transparent);color:var(--heading)}
+#uso .mp-callout::after{content:"";position:absolute;z-index:-1;right:-55px;top:-95px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--brand-blue-bright) 13%,transparent),color-mix(in srgb,var(--primary) 7%,transparent) 48%,transparent 72%);pointer-events:none}
+#uso .mp-callout .mp-big{font-size:clamp(30px,4vw,42px);font-weight:850;letter-spacing:-.04em;line-height:1.05;background:linear-gradient(110deg,var(--brand-blue),var(--brand-blue-bright) 65%,var(--primary));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+#uso .mp-callout .mp-big small{display:block;margin-top:7px;font-size:14px;font-weight:700;letter-spacing:.01em;color:var(--text-secondary);-webkit-text-fill-color:var(--text-secondary)}
+#uso .mp-callout h3{margin:0 0 7px;color:var(--heading);font-size:clamp(17px,2vw,20px);line-height:1.3}
+#uso .mp-callout p{margin:0;color:var(--muted-foreground);font-size:14.5px;line-height:1.6;max-width:720px}
+@media(max-width:600px){#uso .mp-callout{grid-template-columns:1fr;gap:14px;padding:22px 20px}#uso .mp-callout .mp-big{font-size:34px}}
+@media(prefers-reduced-motion:no-preference){#uso .mp-callout{transition:box-shadow .3s ease,border-color .3s ease}#uso .mp-callout:hover{border-color:var(--border-3);box-shadow:0 16px 34px color-mix(in srgb,var(--brand-blue) 10%,transparent)}}
+
+
+/* Acompañamiento Model Pro · paleta oscura */
+#model-pro{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 8% 15%,color-mix(in srgb,var(--brand-blue-bright) 16%,transparent),transparent 34%),radial-gradient(ellipse at 92% 85%,color-mix(in srgb,var(--primary) 12%,transparent),transparent 32%),var(--bg-dark-section)}
+#model-pro .mp-ey{color:var(--teal-light)}
+#model-pro .mp-h2{color:var(--on-dark-heading)}
+#model-pro .mp-accomp-intro .mp-h2 span{background:linear-gradient(100deg,var(--blue-light) 0%,var(--brand-blue-bright) 52%,var(--teal-light) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#model-pro .mp-lead{color:var(--on-dark-desc)}
+#model-pro .mp-accomp-strip article{position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--blue-light) 22%,transparent);border-top:2px solid var(--brand-blue-bright);border-radius:0 0 12px 12px;background:linear-gradient(145deg,color-mix(in srgb,var(--dark-surface) 96%,transparent),color-mix(in srgb,var(--dark-bg) 98%,transparent));box-shadow:0 10px 25px color-mix(in srgb,var(--black) 16%,transparent);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+#model-pro .mp-accomp-strip article:nth-child(even){border-top-color:var(--primary)}
+#model-pro .mp-accomp-strip article>span{color:var(--blue-light)}
+#model-pro .mp-accomp-strip article:nth-child(even)>span{color:var(--teal-light)}
+#model-pro .mp-accomp-strip b{color:var(--on-dark-heading)}
+#model-pro .mp-accomp-strip p{color:var(--on-dark-desc)}
+#model-pro .mp-accomp-service{border-color:color-mix(in srgb,var(--blue-light) 28%,transparent);background:linear-gradient(105deg,color-mix(in srgb,var(--dark-surface) 96%,transparent),color-mix(in srgb,var(--dark-bg) 98%,transparent));box-shadow:0 10px 28px color-mix(in srgb,var(--black) 16%,transparent)}
+#model-pro .mp-accomp-service-mark{background:linear-gradient(135deg,color-mix(in srgb,var(--brand-blue-bright) 20%,transparent),color-mix(in srgb,var(--primary) 16%,transparent));color:var(--teal-light);border:1px solid color-mix(in srgb,var(--teal-light) 20%,transparent)}
+#model-pro .mp-accomp-service div small{color:var(--teal-light)}
+#model-pro .mp-accomp-service div b{color:var(--on-dark-heading)}
+#model-pro .mp-accomp-service div p{color:var(--on-dark-desc)}
+#model-pro .mp-accomp-service-link{color:var(--blue-light)}
+#model-pro .mp-accomp-service-link:hover{color:var(--teal-light)}
+@media(hover:hover){#model-pro .mp-accomp-strip article:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--teal-light) 50%,transparent);box-shadow:0 16px 32px color-mix(in srgb,var(--black) 24%,transparent),0 0 22px color-mix(in srgb,var(--brand-blue-bright) 10%,transparent)}}
+</style>
+<style id="mp-ficha-ajustes">
+/* Alias de tokens usados por la ficha (todos apuntan a paleta-tokens.css) */
+:root{--carbon:color-mix(in srgb,var(--secondary) 82%,var(--black));--marino:var(--secondary);--profundo:color-mix(in srgb,var(--secondary) 62%,var(--brand-blue));--az:var(--brand-blue);--azsh:var(--brand-blue-bright);--azlum:color-mix(in srgb,var(--brand-blue-bright) 60%,var(--white));--tq:var(--primary);--tq2:color-mix(in srgb,var(--primary) 66%,var(--white));--ink:var(--foreground);--mut:var(--muted-foreground);--gris:color-mix(in srgb,var(--muted-foreground) 50%,var(--white));--bg:var(--background);--bg2:color-mix(in srgb,var(--primary) 5%,var(--background));--ln:color-mix(in srgb,var(--brand-blue) 16%,var(--white));--dk:var(--secondary);--dk2:color-mix(in srgb,var(--secondary) 82%,var(--black))}
+/* Evita desplazamiento horizontal por elementos decorativos */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+.mp-wrap{width:100%;max-width:100%;overflow-x:clip}
+/* Marcas de validación (borrar al aprobar) */
+.mp-val{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:6px;background:var(--warning-bg);color:var(--warning-text)!important;-webkit-text-fill-color:var(--warning-text)!important;border:1px solid var(--warning);font:700 11px/1.5 var(--font-body);letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}
+body.mp-novals .mp-val{display:none}
+.mp-pnav a.mp-sub-cta{background:var(--blue-mid)}
+.mp-keys b{white-space:nowrap;font-size:22px}
+
+/* ===== Reglas de marca Model Pro · ficha SHINING 3D =====
+   Tipografía oficial · secciones oscuras con el degradado oficial ·
+   título sólido + degradado solo en .title-key · azul SHINING solo como acento
+   (eyebrow, chips, líneas). Botones = degradado de marca. */
+body{font-family:var(--font-body)}
+h1,h2,h3,h4,.mp-htit,.mp-h2,.mp-big,.mp-spec-card strong,.mp-modes2 b,.mp-fs-num{font-family:var(--font-head)}
+.mp-keys b{font-family:var(--font-mono)}
+.mp-hero.dark,.mp-dark.dark,#tamano.dark,#model-pro.dark{background:var(--bg-dark-section)!important}
+.mp-h2,.mp-fit h3,.mp-callout h3{color:var(--heading)}
+.dark .mp-h2,.dark .mp-htit,.dark h3,#tamano .mp-h2,#model-pro .mp-h2{color:var(--white)}
+.title-key{background-image:var(--grad-text-light)!important;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
+.dark .title-key{background-image:var(--grad-text-dark)!important}
+.mp-ey,#tamano .mp-ey,#model-pro .mp-ey,.dark .mp-ey,#uso .mp-ey,#contacto .scanner-request-eyebrow{color:var(--shining)!important}
+.mp-badge{background:color-mix(in srgb,var(--shining) 22%,transparent);color:var(--on-dark-heading);border:1px solid color-mix(in srgb,var(--shining) 55%,transparent)}
+.mp-tag{color:var(--shining)}
+.mp-yes::before,.mp-no::before,#tamano .mp-yes::before,#tamano .mp-no::before{background:var(--shining-grad)!important;animation:none}
+.mp-fs::after,#uso .mp-big4>div::after,.mp-modes2>div::after{background:var(--shining-grad)}
+#model-pro .mp-accomp-strip article,#model-pro .mp-accomp-strip article:nth-child(even){border-top-color:var(--shining)}
+#uso .mp-callout{border-left-color:var(--shining)}
+.mp-pnav a:hover,.mp-pnav a.on{border-color:var(--shining)}
+.mp-btn,#contacto .scanner-form-actions button,#contacto .scanner-request-submit button{background:var(--grad-btn-light);border-radius:var(--btn-radius);box-shadow:var(--btn-shadow)}
+.dark .mp-btn{background:var(--grad-btn-dark)}
+.mp-btn:hover{background:var(--grad-btn-light);box-shadow:var(--btn-shadow-hover)}
+.dark .mp-btn:hover{background:var(--grad-btn-dark)}
+#contacto .scanner-request-intro h2{color:var(--heading)!important}
+#contacto .scanner-request-intro h2 [data-intro-title]{background:none!important;color:var(--heading)!important;-webkit-text-fill-color:currentColor}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://model-pro.com.mx/"}, {"@type": "ListItem", "position": 2, "name": "Escáneres 3D", "item": "https://model-pro.com.mx/escaneres-3d/"}, {"@type": "ListItem", "position": 3, "name": "FreeScan Trak Nova", "item": "https://model-pro.com.mx/escaneres-3d/freescan-trak-nova/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Puedo probarlo con mi pieza antes de comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Coordinamos una demostración con tus piezas, presencial o remota, según su tamaño y dónde estén."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre TE Nova y UE Nova?", "acceptedAnswer": {"@type": "Answer", "text": "Son los dos escáneres del sistema. El TE Nova es compacto (1.2 kg) y se usa con tracking dinámico en espacios reducidos o para capturar detalle fino. El UE Nova (1.6 kg) es el láser de mayor alcance, con un campo de visión de hasta 2.6 × 2.2 m para cubrir superficies grandes. Se combinan: primero un barrido amplio con el UE Nova y después afinas zonas con el TE Nova."}}, {"@type": "Question", "name": "¿Necesito marcadores?", "acceptedAnswer": {"@type": "Answer", "text": "La fotogrametría por video (VPG) elimina la necesidad de marcadores codificados. En la mayoría de las piezas no hace falta pegar marcadores; en superficies muy grandes el fabricante puede recomendarlos para mantener la precisión. Lo confirmamos con tu pieza."}}, {"@type": "Question", "name": "¿De verdad funciona sin cables?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. En modo inalámbrico, el TE Nova trabaja hasta unas 2.5 horas y el UE Nova alrededor de 1 hora, con baterías intercambiables para no interrumpir el escaneo. También existe un modo cableado con fibra óptica. El modo inalámbrico necesita un router Wi-Fi y el equipo incluye uno. La conexión inalámbrica solo transmite datos y no afecta la exactitud."}}, {"@type": "Question", "name": "¿Necesito comprar otro software para usarlo?", "acceptedAnswer": {"@type": "Answer", "text": "El Trak Nova captura y fusiona los datos 3D de la pieza. Para inspeccionar o hacer ingeniería inversa se trabaja con un software especializado: Shining 3D Inspect o Geomagic Control X para inspección, y Geomagic Design X para ingeniería inversa. Te ayudamos a elegir según tus piezas."}}, {"@type": "Question", "name": "¿Qué computadora necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Se recomienda una estación de trabajo de alto rendimiento. Te indicamos la configuración que pide el fabricante según tu caso, y también existe una estación de trabajo móvil opcional para escanear en sitio."}}]}
+</script>
+
+<style id="mp-freescan-3d-css">
+/* ===== PARTE 1: visor 3D Sketchfab directo (sin botón, lazy por viewport) ===== */
+.mp-viewer-3d{position:relative;width:100%;aspect-ratio:4/3;max-height:440px;overflow:hidden;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.mp-viewer-3d>img{width:100%;height:100%;object-fit:contain;padding:18px;display:block}
+.mp-viewer-3d>iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;z-index:2;background:transparent}
+/* ===== PARTE 3: recuadros translúcidos (vidrio) sobre fondo oscuro ===== */
+.mp-fit,.mp-fs,.mp-flow-note,.mp-accomp-service{
+  background:linear-gradient(145deg,color-mix(in srgb,var(--white) 12%,transparent),color-mix(in srgb,var(--white) 6%,transparent))!important;
+  border:1px solid color-mix(in srgb,var(--white) 15%,transparent)!important;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)
+}
+/* ===== CTA: contacto destacado ===== */
+.mp-cta{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;margin-top:30px;padding:32px 36px;border-radius:20px;border:1.5px solid color-mix(in srgb,var(--primary) 70%,transparent);background:linear-gradient(120deg,color-mix(in srgb,var(--primary) 28%,var(--dark-surface)),color-mix(in srgb,var(--brand-blue) 40%,var(--dark-surface)));box-shadow:0 18px 50px color-mix(in srgb,var(--primary) 22%,transparent)}
+.mp-cta::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--primary),var(--brand-blue-bright))}
+.mp-cta .mp-cta-ey{display:block;margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-label)}
+.mp-cta h3{margin:0 0 8px;font-size:26px;line-height:1.2;color:var(--white)}
+.mp-cta p{margin:0;font-size:16px;line-height:1.55;color:var(--on-dark-desc)}
+.mp-cta-actions{display:flex;flex-direction:column;gap:10px;min-width:270px;text-align:center}
+.mp-cta .mp-btn{display:block;width:auto;margin:0;padding:16px 28px;font-size:16px;background:var(--grad-btn-light);box-shadow:var(--btn-shadow)}
+.mp-cta .mp-btn:hover{box-shadow:var(--btn-shadow-hover)}
+.mp-cta-sec{font-size:14px;font-weight:600;color:var(--white);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.mp-cta{grid-template-columns:1fr;padding:26px 22px 26px 26px}.mp-cta h3{font-size:22px}.mp-cta-actions{min-width:0}}
+.mp-flow-note a{color:var(--on-dark-label);font-weight:700;text-decoration:underline}
+.mp-sys-media{margin-top:34px}
+.mp-sys-media .mp-vid{margin:16px auto 0;max-width:880px;aspect-ratio:16/9;height:auto;border-radius:16px}
+/* ===== Contacto destacado: sección oscura + formulario que resalta ===== */
+#contacto.scanner-request-section{position:relative;overflow:hidden;padding:96px 24px!important;background:var(--grad-bg-dark)!important;color:var(--on-dark)!important}
+#contacto.scanner-request-section::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 55% 50% at 82% 18%,color-mix(in srgb,var(--primary) 30%,transparent),transparent 70%),radial-gradient(ellipse 45% 45% at 8% 92%,color-mix(in srgb,var(--brand-blue-bright) 26%,transparent),transparent 70%)}
+#contacto .scanner-request-grid{position:relative;z-index:1}
+#contacto .scanner-request-eyebrow{color:var(--on-dark-label)!important}
+#contacto .scanner-request-intro h2,#contacto .scanner-request-intro h2 [data-intro-title]{color:var(--white)!important;-webkit-text-fill-color:currentColor}
+#contacto .scanner-request-intro h2 [data-intro-highlight]{background-color:transparent!important;background-image:var(--grad-text-dark)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+#contacto .scanner-request-intro>p:not(.scanner-request-eyebrow){color:var(--on-dark-desc);font-size:18px}
+#contacto .scanner-request-intro li{background:linear-gradient(145deg,color-mix(in srgb,var(--white) 12%,transparent),color-mix(in srgb,var(--white) 6%,transparent));border-color:color-mix(in srgb,var(--white) 16%,transparent);color:var(--on-dark-desc);box-shadow:none}
+#contacto .scanner-request-intro li b{color:var(--white)}
+#contacto .scanner-request-intro li small{color:var(--on-dark-desc);font-size:14px}
+#contacto .scanner-request-intro li span{background:color-mix(in srgb,var(--primary) 30%,transparent);color:var(--white)}
+#contacto .scanner-request-card{position:relative;overflow:hidden;border:2px solid color-mix(in srgb,var(--primary) 70%,transparent);box-shadow:0 0 0 8px color-mix(in srgb,var(--primary) 12%,transparent),0 34px 90px color-mix(in srgb,var(--black) 45%,transparent),0 0 70px color-mix(in srgb,var(--primary) 28%,transparent)}
+#contacto .scanner-request-card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--primary),var(--brand-blue-bright))}
+#contacto .scanner-choice-fieldset legend{font-size:22px}
+#contacto .scanner-choice-card{border:2px solid color-mix(in srgb,var(--primary) 40%,var(--border-2));box-shadow:0 4px 14px color-mix(in srgb,var(--secondary) 7%,transparent)}
+#contacto .scanner-choice-card:hover{transform:translateY(-2px);border-color:var(--primary);box-shadow:0 10px 26px color-mix(in srgb,var(--primary) 22%,transparent)}
+#contacto .scanner-choice-icon{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:color-mix(in srgb,var(--primary) 14%,transparent);color:var(--brand-blue);font-size:21px}
+#contacto .scanner-choice-card input{appearance:none;-webkit-appearance:none;top:12px;right:12px;width:26px;height:26px;border:2px solid color-mix(in srgb,var(--primary) 70%,var(--border-2));border-radius:50%;background:var(--white);cursor:pointer;transition:background .15s,border-color .15s}
+#contacto .scanner-choice-card input:checked{border-color:var(--brand-blue-bright);background:var(--brand-blue-bright) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+#contacto .scanner-choice-card:has(input:checked){border-color:var(--brand-blue-bright);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand-blue-bright) 22%,transparent)}
+#contacto .scanner-choice-hint{font-size:14px;font-weight:600;color:var(--brand-blue)}
+@keyframes mp-nudge{0%,100%{box-shadow:0 4px 14px color-mix(in srgb,var(--secondary) 7%,transparent)}50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--primary) 22%,transparent)}}
+#contacto .scanner-choice-grid:not(:has(input:checked)) .scanner-choice-card{animation:mp-nudge 2.2s ease-in-out 3}
+#contacto .scanner-choice-grid:not(:has(input:checked)) .scanner-choice-card:nth-child(2){animation-delay:.25s}
+#contacto .scanner-choice-grid:not(:has(input:checked)) .scanner-choice-card:nth-child(3){animation-delay:.5s}
+@media(prefers-reduced-motion:reduce){#contacto .scanner-choice-grid .scanner-choice-card{animation:none!important}#contacto .scanner-choice-card:hover{transform:none}}
+#contacto .scanner-form-actions button{min-width:100%!important;min-height:56px;font-size:17px;font-weight:700}
+@media(max-width:760px){#contacto.scanner-request-section{padding:64px 18px!important}#contacto .scanner-choice-fieldset legend{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="mp-wrap">
+
+
+<div class="mp-pnav"><div class="mp-co">
+  <b>FreeScan Trak Nova</b>
+  <a href="#uso">Para qué sirve</a>
+  <a href="#tamano">¿Es para ti?</a>
+  <a href="#sistema">El sistema</a>
+  <a href="#flujo">Flujo de trabajo</a>
+  <a href="#datos">Datos técnicos</a>
+  <a href="#faq">Preguntas</a>
+  <a href="#contacto" class="mp-sub-cta">Demo</a>
+</div></div>
+
+<section class="dark mp-hero">
+  <div class="mp-co">
+    <div>
+      <p class="mp-crumb"><a href="/">Inicio</a> › <a href="/escaneres-3d/">Escáneres 3D</a> › FreeScan Trak Nova</p>
+      <span class="mp-badge">Tracking dinámico · Inalámbrico · Grado metrología</span>
+      <h1 class="mp-htit">FreeScan Trak Nova: escaneo 3D inalámbrico para <span class="title-key">piezas de gran tamaño</span></h1>
+      <p class="mp-aka">Sistema con dos escáneres: TE Nova y UE Nova</p>
+      <p class="mp-hsub">Mide maquinaria, estructuras y piezas grandes con precisión de metrología, sin cables y sin pegar marcadores codificados. Lo pruebas con tu pieza antes de decidir.</p>
+      <div class="mp-hctas">
+        <a class="mp-btn" href="#contacto" data-mp-intent="demo">Solicitar demostración</a>
+        <a class="mp-btn-o" href="#tamano">¿Es para mi pieza?</a>
+      </div>
+    </div>
+    <div class="mp-hvis"><div class="mp-viewer-3d"><div class="mp-phd" style="height:100%">Imagen del Trak Nova pendiente</div></div><span class="mp-val">imagen del Trak Nova pendiente (escaneres/freescan-trak-nova.webp)</span>
+      <div class="mp-keys">
+        <div><b>0.02 mm</b><span>precisión</span></div>
+        <div><b>2.6 × 2.2 m</b><span>campo de visión</span></div>
+        <div><b>1.2 kg</b><span>peso del TE Nova</span></div>
+        <div><b>2.5 h</b><span>batería del TE Nova</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mp-sect" id="uso">
+  <div class="mp-co">
+    <p class="mp-ey">Para qué sirve</p>
+    <h2 class="mp-h2">Donde más se aprovecha un sistema de tracking</h2>
+    <div class="mp-big4" style="margin-top:22px">
+      <div><i class="ti ti-chart-dots-3"></i><b>Control de calidad</b><span>Pieza real contra el CAD, también en piezas grandes</span></div>
+      <div><i class="ti ti-rotate-3d"></i><b>Ingeniería inversa</b><span>Maquinaria y estructuras sin planos</span></div>
+      <div><i class="ti ti-tool"></i><b>Mantenimiento y reparación</b><span>Revisión de desgaste y deformaciones</span></div>
+      <div><i class="ti ti-building-monument"></i><b>Archivo digital y patrimonio</b><span>Documenta objetos y espacios grandes</span></div>
+    </div>
+    <div class="mp-callout">
+      <div class="mp-big">2.6 × 2.2 m<small>campo de visión del UE Nova</small></div>
+      <div><h3>¿Tu pieza no cabe en una mesa? Este es el sistema.</h3><p>Maquinaria de construcción, aviación civil y energía: el UE Nova cubre áreas amplias de una pasada y el TE Nova entra en espacios reducidos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark mp-sect mp-alt" id="tamano">
+  <div class="mp-co">
+    <p class="mp-ey">¿Es para ti?</p>
+    <h2 class="mp-h2">Revisa si es el indicado para tu pieza</h2>
+    <div class="mp-fit" style="margin-top:26px">
+      <article class="mp-yes">
+        <div class="mp-fit-head">
+          <span class="mp-fit-symbol"><i class="ti ti-circle-check"></i></span>
+          <div><span class="mp-fit-kicker">Este sistema encaja contigo</span><h3>Es buena opción si…</h3></div>
+        </div>
+        <ul>
+          <li><i class="ti ti-arrows-maximize"></i><span>Tus piezas son grandes: maquinaria, estructuras, carrocerías, aspas o componentes de planta.</span></li>
+          <li><i class="ti ti-ruler-measure"></i><span>Necesitas exactitud sobre todo el volumen, no solo en una zona de la pieza.</span></li>
+          <li><i class="ti ti-wifi"></i><span>Trabajas en planta, en campo o en espacios reducidos y no quieres cables ni marcadores codificados.</span></li>
+        </ul>
+      </article>
+      <article class="mp-no">
+        <div class="mp-fit-head">
+          <span class="mp-fit-symbol"><i class="ti ti-adjustments-horizontal"></i></span>
+          <div><span class="mp-fit-kicker">Conviene comparar alternativas</span><h3>Mejor mira otro modelo si…</h3></div>
+        </div>
+        <ul>
+          <li><i class="ti ti-box"></i><span>Tus piezas son pequeñas a medianas: <a href="/escaneres-3d/freescan-combo-plus-wireless/">Combo+ Wireless</a></span></li>
+          <li><i class="ti ti-crosshair"></i><span>Necesitas una tolerancia más exigente (por ejemplo, 10 o 5 micras): <a href="/escaneres-3d/#optimscan-q12">OptimScan Q12</a></span></li>
+          <li><i class="ti ti-tool"></i><span>Escaneas piezas grandes pero no necesitas tracking dinámico: <a href="/escaneres-3d/#freescan-ue-pro2">UE Pro2</a><span class="mp-val">validar esta recomendación con el equipo técnico</span></span></li>
+        </ul>
+      </article>
+    </div>
+    <div class="mp-cta">
+      <div>
+        <span class="mp-cta-ey">¿Tienes dudas?</span>
+        <h3>Cuéntanos qué vas a escanear y te decimos si es el equipo correcto</h3>
+        <p>Nos compartes el tamaño de tu pieza y lo que necesitas medir o reconstruir. Te respondemos con una recomendación honesta, aunque sea otro modelo.</p>
+      </div>
+      <div class="mp-cta-actions">
+        <a class="mp-btn" href="#contacto" data-mp-intent="recomendacion">Cuéntanos tu pieza</a>
+        <a class="mp-cta-sec" href="#contacto" data-mp-intent="demo">o solicita una demostración</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mp-sect" id="sistema">
+  <div class="mp-co">
+    <p class="mp-ey">El sistema</p>
+    <h2 class="mp-h2">Un sistema, dos escáneres, cinco ventajas</h2>
+    <p class="mp-lead">Primero un barrido amplio con el UE Nova y después afinas las zonas importantes con el TE Nova. Todo en un mismo modelo, dentro de un solo maletín.</p>
+    <div class="mp-modes2" style="margin-top:22px">
+      <div><b>TE</b><h3>Tracking dinámico</h3><p>Compacto y ágil, para espacios reducidos y detalle fino. Hasta 62 líneas láser</p></div>
+      <div><b>UE</b><h3>Láser de gran alcance</h3><p>Cubre hasta 2.6 × 2.2 m de una pasada con 50 líneas láser azules</p></div>
+      <div><b>VPG</b><h3>Sin marcadores codificados</h3><p>Fotogrametría por video para mantener la exactitud</p></div>
+      <div><b>Wi-Fi</b><h3>Sin cables</h3><p>Baterías intercambiables y modo cableado opcional</p></div>
+      <div><b>2 en 1</b><h3>Datos fusionados</h3><p>Barrido amplio y detalle fino en un solo modelo</p></div>
+    </div>
+    <div class="mp-sys-media">
+      <div class="mp-gal">
+        <div class="mp-ph mp-big">FOTO 1 · TE Nova y UE Nova juntos, con el maletín abierto <span class="mp-val">imagen pendiente</span></div>
+        <div class="mp-ph">FOTO 2 · Escaneo de una pieza grande en planta <span class="mp-val">imagen pendiente</span></div>
+        <div class="mp-ph">FOTO 3 · TE Nova en un espacio reducido <span class="mp-val">imagen pendiente</span></div>
+        <div class="mp-ph">FOTO 4 · Resultado: malla o reporte en pantalla <span class="mp-val">imagen pendiente</span></div>
+        <div class="mp-ph">FOTO 5 · Maletín y accesorios incluidos <span class="mp-val">imagen pendiente</span></div>
+      </div>
+      <!-- VIDEO: reemplazar el bloque .mp-vid por un iframe de YouTube, por ejemplo:
+           <iframe src="https://www.youtube.com/embed/ID_DEL_VIDEO" title="FreeScan Trak Nova en acción" loading="lazy" allowfullscreen style="width:100%;height:100%;border:0;border-radius:16px"></iframe>
+           Opción temporal (video de SHINING 3D): ID gbHoAOd5QwQ "Large-Scale to Fine Details with Data Fusion".
+           Ideal: un video propio de Model Pro escaneando una pieza grande. -->
+      <div class="mp-ph mp-vid" id="video">VIDEO DE YOUTUBE · Trak Nova en acción (16:9) <span class="mp-val">video pendiente</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark mp-sect mp-dark" id="flujo">
+  <div class="mp-co">
+    <div class="mp-flow-intro">
+      <p class="mp-ey">Un flujo de trabajo conectado</p>
+      <h2 class="mp-h2">Del escaneo a <span class="title-key">tu resultado final.</span></h2>
+      <p class="mp-lead">Captura la pieza completa con ambos escáneres y llévala al software que necesite tu aplicación: inspección, ingeniería inversa o diseño.</p>
+    </div>
+    <div class="mp-flow">
+      <article class="mp-fs">
+        <div class="mp-fs-top"><span class="mp-fs-num">01</span><span class="mp-fs-icon"><i class="ti ti-scan"></i></span></div>
+        <h3>Escaneas y fusionas</h3>
+        <p>Combinas el escaneo láser de largo alcance con el seguimiento dinámico de detalles locales, y unes los datos de ambos escáneres en una sola malla.</p>
+        <span class="mp-fs-result">RESULTADO · DATOS 3D COMPLETOS</span>
+      </article>
+      <article class="mp-fs">
+        <div class="mp-fs-top"><span class="mp-fs-num">02</span><span class="mp-fs-icon"><i class="ti ti-shape"></i></span></div>
+        <h3>Inspeccionas</h3>
+        <p>Comparas la malla contra tu CAD y generas el reporte de desviaciones con un software de inspección como Shining 3D Inspect o Geomagic Control X.</p>
+        <span class="mp-fs-result">RESULTADO · INFORME DE INSPECCIÓN</span>
+      </article>
+      <article class="mp-fs">
+        <div class="mp-fs-top"><span class="mp-fs-num">03</span><span class="mp-fs-icon"><i class="ti ti-clipboard-check"></i></span></div>
+        <h3>Reconstruyes o diseñas</h3>
+        <p>Conviertes la malla en un modelo CAD editable con un software de ingeniería inversa como Geomagic Design X.</p>
+        <span class="mp-fs-result">RESULTADO · MODELO CAD</span>
+      </article>
+    </div>
+    <div class="mp-flow-note"><strong>Armamos el flujo contigo.</strong> Según tus piezas y tu operación, te recomendamos el software de inspección o de ingeniería inversa que mejor se adapta. <a href="#contacto" data-mp-intent="recomendacion">Habla con un asesor</a>.<span class="mp-val">validar con el equipo técnico: qué software de adquisición viene con el equipo y compatibilidad con otro software</span></div>
+  </div>
+</section>
+
+<section class="mp-sect mp-specs" id="datos">
+  <div class="mp-co">
+    <div class="mp-spec-head">
+      <div>
+        <p class="mp-ey">Características del equipo</p>
+        <h2 class="mp-h2">Especificaciones técnicas</h2>
+        <p class="mp-lead">Alcance, exactitud y autonomía del FreeScan Trak Nova para que lo integres a tu operación.</p>
+      </div>
+      <span class="mp-spec-mark"><i class="ti ti-ruler-measure"></i> Ficha del equipo</span>
+    </div>
+    <div class="mp-spec-grid">
+      <article class="mp-spec-card mp-spec-card-main"><span class="mp-spec-icon"><i class="ti ti-frame"></i></span><span class="mp-spec-label">Campo de visión</span><strong>2600 × 2200 <small>mm</small></strong><p>Lo que cubre el UE Nova de una pasada.</p><div class="mp-spec-foot">800 – 3500 mm <span>Distancia de trabajo UE Nova</span></div></article>
+      <article class="mp-spec-card"><span class="mp-spec-icon"><i class="ti ti-target"></i></span><span class="mp-spec-label">Precisión</span><strong>0.02 <small>mm</small></strong><p>Exactitud de escaneo. En piezas grandes, la fotogrametría VPG ayuda a mantener la exactitud en todo el volumen.</p><div class="mp-spec-foot">Sin marcas codificadas <span>Fotogrametría VPG</span></div></article>
+      <article class="mp-spec-card"><span class="mp-spec-icon"><i class="ti ti-weight"></i></span><span class="mp-spec-label">Ligero y portátil</span><strong>1.2 / 1.6 <small>kg</small></strong><p>TE Nova y UE Nova, con todo el sistema en un solo maletín.</p><div class="mp-spec-foot">Carbono <span>Estructura ligera y estable</span></div></article>
+      <article class="mp-spec-card"><span class="mp-spec-icon"><i class="ti ti-battery-2"></i></span><span class="mp-spec-label">Trabajo inalámbrico</span><strong>Hasta 2.5 <small>h</small></strong><p>Autonomía del TE Nova. El UE Nova trabaja alrededor de 1 hora.</p><div class="mp-spec-foot">Baterías intercambiables <span>Escaneo continuo</span></div></article>
+    </div>
+    <details class="mp-det mp-spec-details mp-computer-details">
+      <summary><span><i class="ti ti-device-desktop"></i> Computadora recomendada</span><i class="ti ti-chevron-down"></i></summary>
+      <div class="mp-spec-computer">
+        <div class="mp-spec-computer-copy">
+          <div><span class="mp-spec-label">Estación de trabajo</span><h3>Requisitos para escanear y procesar</h3><p>Te indicamos la configuración que recomienda el fabricante para tu caso.</p></div>
+        </div>
+        <div class="mp-spec-requirements">
+          <div><span>Sistema operativo</span><b>Windows 10 / 11 Pro <span class="mp-val">pendiente</span></b></div>
+          <div><span>Procesador y tarjeta gráfica</span><b>Estación de trabajo de alto rendimiento <span class="mp-val">pendiente: requisitos exactos</span></b></div>
+          <div><span>Opcional</span><b>Estación de trabajo móvil todo en uno</b></div>
+        </div>
+      </div>
+    </details>
+    <details class="mp-det mp-spec-details">
+      <summary><span><i class="ti ti-list-details"></i> Consultar todas las especificaciones</span><i class="ti ti-chevron-down"></i></summary>
+      <div class="mp-tbl-wrap"><table class="mp-tbl"><tbody>
+        <tr><td>Precisión de escaneo</td><td>0.02 mm</td></tr>
+        <tr><td>Precisión volumétrica</td><td>0.062 mm (en 12 m³)</td></tr>
+        <tr><td>Precisión volumétrica con VPG</td><td>0.046 mm + 0.012 mm/m</td></tr>
+        <tr><td>Líneas láser</td><td>TE Nova: hasta 62 (alta velocidad), 25 paralelas (detalle) y 1 (cavidades profundas) · UE Nova: 50 azules (alta velocidad), 7 paralelas (detalle) y 1 (cavidades profundas) <span class="mp-val">validar con la ficha oficial</span></td></tr>
+        <tr><td>Resolución</td><td>0.01 a 10 mm</td></tr>
+        <tr><td>Campo de visión máximo</td><td>2600 × 2200 mm</td></tr>
+        <tr><td>Profundidad de campo</td><td>TE Nova: 380 mm (170 – 550 mm) · UE Nova: 2700 mm (800 – 3500 mm)</td></tr>
+        <tr><td>Peso neto</td><td>TE Nova: 1.2 kg · UE Nova: 1.6 kg</td></tr>
+        <tr><td>Autonomía inalámbrica</td><td>TE Nova: hasta 2.5 h · UE Nova: alrededor de 1 h (baterías intercambiables)</td></tr>
+        <tr><td>Conexión</td><td>Inalámbrica (router Wi-Fi incluido) o cableada con fibra óptica</td></tr>
+        <tr><td>Incluye</td><td>Maletín portátil · baterías intercambiables · router Wi-Fi</td></tr>
+        <tr><td>Opcionales</td><td>Kit de marcadores Metrology Pro · estación de trabajo móvil · mesa giratoria de dos ejes</td></tr>
+        <tr><td>Verificación</td><td>VDI/VDE 2634 Parte 3 · ISO 10360 · laboratorio acreditado ISO/IEC 17025</td></tr>
+      </tbody></table></div>
+      <p class="mp-spec-source">Las especificaciones pueden variar según la configuración y las condiciones de uso. Consulta la documentación del fabricante para confirmar los requisitos de tu proyecto. <span class="mp-val">pendiente de confirmar con ficha: velocidad de escaneo, número de líneas láser, fuente de luz y requisitos de computadora</span></p>
+    </details>
+  </div>
+</section>
+
+<section class="dark mp-sect mp-accomp" id="model-pro"><div class="mp-co">
+  <div class="mp-accomp-heading"><div class="mp-accomp-intro"><p class="mp-ey">Acompañamiento Model Pro</p><h2 class="mp-h2">La tecnología correcta. <span class="title-key">El respaldo para aprovecharla.</span></h2><p class="mp-lead">Te acompañamos para integrar el sistema a las condiciones reales de tu operación.</p></div></div>
+  <div class="mp-accomp-strip">
+    <article><span>01</span><b>Revisamos tu pieza</b><p>Tamaño, material y tolerancia, para confirmar que este es el equipo.</p></article>
+    <article><span>02</span><b>Demostración con tu pieza</b><p>Presencial o remota, antes de decidir.</p></article>
+    <article><span>03</span><b>Software y archivos</b><p>Te orientamos con licencias, compatibilidad y formatos.</p></article>
+    <article><span>04</span><b>Capacitación y soporte</b><p>En español, para que tu equipo lo use desde el primer día.</p></article>
+  </div>
+  <div class="mp-accomp-service"><span class="mp-accomp-service-mark"><i class="ti ti-ruler-measure"></i></span><div><small>OTRA FORMA DE TRABAJAR CON NOSOTROS</small><b>¿Necesitas digitalizar o inspeccionar una pieza sin adquirir un equipo?</b><p>Conoce nuestros servicios de escaneo 3D e inspección dimensional.</p></div><a href="/servicios/" class="mp-accomp-service-link">Ver servicios <i class="ti ti-arrow-up-right"></i></a></div>
+</div></section>
+
+<section class="mp-sect mp-alt" id="faq">
+  <div class="mp-co">
+    <p class="mp-ey" style="text-align:center">Preguntas frecuentes</p>
+    <h2 class="mp-h2" style="text-align:center;margin-bottom:26px">Lo que más nos preguntan</h2>
+    <div class="mp-faq">
+<div class="mp-fq"><button aria-expanded="false">¿Puedo probarlo con mi pieza antes de comprar?<svg class="mp-fi" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mp-fa"><p>Sí. Coordinamos una demostración con tus piezas, presencial o remota, según su tamaño y dónde estén. <span class="mp-val">confirmar logística para piezas grandes en sitio</span></p></div></div>
+<div class="mp-fq"><button aria-expanded="false">¿Qué diferencia hay entre TE Nova y UE Nova?<svg class="mp-fi" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mp-fa"><p>Son los dos escáneres del sistema. El TE Nova es compacto (1.2 kg) y se usa con tracking dinámico en espacios reducidos o para capturar detalle fino. El UE Nova (1.6 kg) es el láser de mayor alcance, con un campo de visión de hasta 2.6 × 2.2 m para cubrir superficies grandes. Se combinan: primero un barrido amplio con el UE Nova y después afinas zonas con el TE Nova. </p></div></div>
+<div class="mp-fq"><button aria-expanded="false">¿Necesito marcadores?<svg class="mp-fi" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mp-fa"><p>La fotogrametría por video (VPG) elimina la necesidad de marcadores codificados. En la mayoría de las piezas no hace falta pegar marcadores; en superficies muy grandes el fabricante puede recomendarlos para mantener la precisión. Lo confirmamos con tu pieza. <span class="mp-val">validar con el equipo técnico</span></p></div></div>
+<div class="mp-fq"><button aria-expanded="false">¿De verdad funciona sin cables?<svg class="mp-fi" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mp-fa"><p>Sí. En modo inalámbrico, el TE Nova trabaja hasta unas 2.5 horas y el UE Nova alrededor de 1 hora, con baterías intercambiables para no interrumpir el escaneo. También existe un modo cableado con fibra óptica. El modo inalámbrico necesita un router Wi-Fi y el equipo incluye uno. La conexión inalámbrica solo transmite datos y no afecta la exactitud. </p></div></div>
+<div class="mp-fq"><button aria-expanded="false">¿Necesito comprar otro software para usarlo?<svg class="mp-fi" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mp-fa"><p>El Trak Nova captura y fusiona los datos 3D de la pieza. Para inspeccionar o hacer ingeniería inversa se trabaja con un software especializado: Shining 3D Inspect o Geomagic Control X para inspección, y Geomagic Design X para ingeniería inversa. Te ayudamos a elegir según tus piezas. <span class="mp-val">validar qué software de adquisición incluye el equipo</span></p></div></div>
+<div class="mp-fq"><button aria-expanded="false">¿Qué computadora necesito?<svg class="mp-fi" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mp-fa"><p>Se recomienda una estación de trabajo de alto rendimiento. Te indicamos la configuración que pide el fabricante según tu caso, y también existe una estación de trabajo móvil opcional para escanear en sitio. <span class="mp-val">pendiente: requisitos exactos de la computadora</span></p></div></div>
+</div>
+  </div>
+</section>
+<section class="scanner-request-section" id="contacto" aria-labelledby="scanner-request-title">
+<div class="mp-co scanner-request-grid">
+  <div class="scanner-request-intro">
+    <p class="scanner-request-eyebrow mp-ey" data-intro-eyebrow>HABLEMOS DE TU PROYECTO</p>
+    <h2 class="mp-h2" id="scanner-request-title"><span data-intro-title>Cuéntanos qué necesitas</span> <span class="title-key" data-intro-highlight>y te orientamos.</span></h2>
+    <p class="mp-lead" data-intro-description>Comparte algunos datos de tu aplicación y te ayudaremos a identificar el siguiente paso.</p>
+    <ul data-intro-steps>
+      <li><span>01</span><div><b>Entendemos tu proyecto</b><br><small>Qué pieza quieres digitalizar y para qué la necesitas.</small></div></li>
+      <li><span>02</span><div><b>Revisamos las opciones</b><br><small>Te orientamos sobre el equipo que puede funcionar.</small></div></li>
+      <li><span>03</span><div><b>Avanzamos contigo</b><br><small>Podemos coordinar una demostración o cotización.</small></div></li>
+    </ul>
+  </div>
+  <div class="scanner-request-card">
+    <form class="scanner-request-form" aria-label="Formulario de orientación sobre escáneres 3D" novalidate autocomplete="on">
+      <fieldset class="scanner-choice-fieldset">
+        <legend>¿Qué necesitas? <span>Puedes elegir más de una opción</span></legend>
+        <div class="scanner-choice-grid">
+          <label class="scanner-choice-card"><input type="checkbox" name="interes" value="Orientación"><span class="scanner-choice-icon" aria-hidden="true">⌖</span><b>Orientación</b><small>Ayuda para elegir un equipo</small></label>
+          <label class="scanner-choice-card"><input type="checkbox" name="interes" value="Demostración"><span class="scanner-choice-icon" aria-hidden="true">▣</span><b>Demostración</b><small>Probar con una pieza real</small></label>
+          <label class="scanner-choice-card"><input type="checkbox" name="interes" value="Cotización"><span class="scanner-choice-icon" aria-hidden="true">▤</span><b>Cotización</b><small>Conocer precio y opciones</small></label>
+        </div>
+        <p class="scanner-choice-hint" data-choice-hint>Selecciona cómo podemos ayudarte.</p>
+      </fieldset>
+      <div class="scanner-dynamic-details" data-dynamic-details hidden>
+        <div class="scanner-request-fields">
+          <label data-field="model" hidden>Modelo de interés <span class="scanner-form-optional">(Opcional)</span>
+            <select name="equipo_interes">
+              <option value="">Aún no lo sé</option>
+              <option>FreeScan Combo+ Wireless</option>
+              <option>OptimScan Q12 / Q12 HD</option>
+              <option>FreeScan Omni</option>
+              <option selected>FreeScan Trak Nova</option>
+              <option>FreeScan UE Pro2</option>
+              <option>EinScan Rigil</option>
+              <option>EinScan Libre</option>
+            </select>
+          </label>
+          <label data-field="size">Tamaño de la pieza*
+            <select name="tipo_pieza" required>
+              <option value="">Selecciona una opción</option>
+              <option>Pequeña (cabe en la mano)</option>
+              <option>Mediana (hasta aproximadamente 1 m)</option>
+              <option>Grande (más de 1 m)</option>
+              <option>Varias piezas de tamaños distintos</option>
+            </select>
+          </label>
+          <label data-field="accuracy">Exactitud que necesitas*
+            <select name="exactitud" required>
+              <option value="">Selecciona una opción</option>
+              <option>Micras (control de calidad / metrología)</option>
+              <option>Décimas de milímetro (ingeniería inversa)</option>
+              <option>No lo tengo claro</option>
+            </select>
+          </label>
+          <label>Nombre*<input type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required></label>
+          <label>Empresa*<input type="text" name="empresa" placeholder="Nombre de tu empresa" autocomplete="organization" required></label>
+          <label>Correo electrónico*<input type="email" name="correo" placeholder="nombre@empresa.com" autocomplete="email" required></label>
+          <label>WhatsApp o teléfono*<input type="tel" name="telefono" placeholder="+52" autocomplete="tel" required></label>
+          <label class="scanner-request-full">¿Qué quieres escanear?* 
+            <textarea name="mensaje" rows="3" placeholder="Describe la pieza, el material o la industria a la que pertenece." required></textarea>
+          </label>
+          <label class="scanner-request-full" data-field="comments" hidden>Comentarios adicionales <span class="scanner-form-optional">(Opcional)</span>
+            <textarea name="comentarios" rows="3" placeholder="Indica cantidades, accesorios u otros detalles que debamos considerar en la cotización."></textarea>
+          </label>
+        </div>
+        <p class="scanner-request-error" data-form-error role="alert" aria-live="polite"></p>
+        <div class="scanner-form-actions"><button type="submit" data-submit-label>Solicitar orientación</button></div>
+        <p class="scanner-request-privacy">Al enviar aceptas nuestro <a href="/aviso-de-privacidad/">aviso de privacidad</a>.</p>
+      </div>    </form>
+    <div class="scanner-request-thanks" hidden aria-live="polite"></div>
+  </div>
+</div>
+</section>
+
+
+
+</div>
+<script>
+document.querySelectorAll(".mp-fq button").forEach(function(b){
+  b.addEventListener("click",function(){var fq=b.parentElement,o=fq.classList.toggle("is-open");b.setAttribute("aria-expanded",o?"true":"false")});
+});
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.mp-pnav a[href^="#"]:not(.mp-sub-cta)'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id='#'+e.target.id;links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')===id)})}})},{rootMargin:"-30% 0px -60% 0px"});
+  secs.forEach(function(s){if(s)io.observe(s)});
+})();
+
+
+</script>
+<script id="contacto-script">
+(function(){
+  var section=document.getElementById('contacto');
+  if(!section)return;
+  var form=section.querySelector('form');
+  var choices=Array.prototype.slice.call(form.querySelectorAll('input[name="interes"]'));
+  var dynamic=section.querySelector('[data-dynamic-details]');
+  var hint=section.querySelector('[data-choice-hint]');
+  var error=section.querySelector('[data-form-error]');
+  var thanks=section.querySelector('.scanner-request-thanks');
+  var submit=section.querySelector('[data-submit-label]');
+  var introEyebrow=section.querySelector('[data-intro-eyebrow]');
+  var introTitle=section.querySelector('[data-intro-title]');
+  var introHighlight=section.querySelector('[data-intro-highlight]');
+  var introDescription=section.querySelector('[data-intro-description]');
+  var introSteps=section.querySelector('[data-intro-steps]');
+  var modelField=section.querySelector('[data-field="model"]');
+  var commentsField=section.querySelector('[data-field="comments"]');
+  var sizeField=section.querySelector('[data-field="size"]');
+  var accuracyField=section.querySelector('[data-field="accuracy"]');
+  var copy={
+    'Orientación':{
+      eyebrow:'ORIENTACIÓN PARA TU PROYECTO',title:'Encuentra el escáner',highlight:'adecuado para tu aplicación.',
+      description:'Cuéntanos sobre la pieza, el nivel de exactitud y el entorno de trabajo. Te ayudaremos a identificar qué tecnología puede responder a tu necesidad.',
+      button:'Solicitar orientación',
+      cardTitle:'Encuentra el equipo adecuado',
+      cardDescription:'Revisamos el tamaño de tu pieza, la exactitud que necesitas y tu proceso para orientarte entre las tecnologías disponibles.'
+    },
+    'Demostración':{
+      eyebrow:'DEMOSTRACIÓN DE ESCANEO 3D',title:'Prueba el equipo',highlight:'con una pieza de tu operación.',
+      description:'Indícanos qué modelo te interesa y cómo es tu aplicación para preparar una demostración enfocada en tu necesidad.',
+      button:'Solicitar demostración',
+      cardTitle:'Prueba el escáner con tu pieza',
+      cardDescription:'Identificamos el modelo de interés y revisamos tu aplicación para preparar una demostración enfocada en tu operación.'
+    },
+    'Cotización':{
+      eyebrow:'COTIZACIÓN DE EQUIPO',title:'Prepara tu proyecto',highlight:'y solicita una cotización.',
+      description:'Comparte el modelo de interés y los detalles de tu aplicación para preparar una propuesta acorde con lo que necesitas.',
+      button:'Solicitar cotización',
+      cardTitle:'Prepara tu cotización',
+      cardDescription:'Tomamos en cuenta el modelo, las características de tu aplicación, las cantidades y los detalles adicionales para preparar una propuesta.'
+    }
+  };
+  function selected(){return choices.filter(function(input){return input.checked;}).map(function(input){return input.value;});}
+  function setFieldVisible(field,visible){
+    field.hidden=!visible;
+    var control=field.querySelector('select,textarea,input');
+    if(control){control.disabled=!visible;if(!visible)control.value='';}
+  }
+  function updateForm(){
+    var values=selected();
+    var hasSelection=values.length>0;
+    var multiple=values.length>1;
+    dynamic.hidden=!hasSelection;
+    hint.hidden=hasSelection;
+    if(!hasSelection){
+      introSteps.innerHTML='';
+      introSteps.hidden=true;
+      introEyebrow.textContent='HABLEMOS DE TU PROYECTO';
+      introTitle.textContent='Cuéntanos qué necesitas';
+      introHighlight.textContent='y te orientamos.';
+      introDescription.textContent='Selecciona una o varias opciones y aquí verás cómo podemos acompañarte en cada una.';
+      submit.textContent='Enviar solicitud';
+      setFieldVisible(modelField,false);
+      setFieldVisible(commentsField,false);
+      setFieldVisible(sizeField,false);
+      setFieldVisible(accuracyField,false);
+      form.setAttribute('aria-label','Formulario de orientación sobre escáneres 3D');
+      return;
+    }
+    var contents=values.map(function(value){return copy[value];});
+    if(multiple){
+      introEyebrow.textContent='ATENCIÓN PARA TU PROYECTO';
+      introTitle.textContent='Cuéntanos qué necesitas';
+      introHighlight.textContent='y lo revisamos contigo.';
+      introDescription.textContent='Has seleccionado varias opciones. Comparte los datos de tu aplicación para que podamos atender cada una de tus necesidades.';
+      submit.textContent='Enviar solicitud';
+    }else{
+      var content=contents[0];
+      introEyebrow.textContent=content.eyebrow;
+      introTitle.textContent=content.title;
+      introHighlight.textContent=content.highlight;
+      introDescription.textContent=content.description;
+      submit.textContent=content.button;
+    }
+    introSteps.innerHTML=contents.map(function(content,index){
+      var number=String(index+1).padStart(2,'0');
+      return '<li><span>'+number+'</span><div><b>'+content.cardTitle+'</b><br><small>'+content.cardDescription+'</small><br><small class="scanner-step-category">'+values[index]+'</small></div></li>';
+    }).join('');
+    introSteps.hidden=false;
+    setFieldVisible(modelField,values.indexOf('Demostración')!==-1||values.indexOf('Cotización')!==-1);
+    setFieldVisible(commentsField,values.indexOf('Cotización')!==-1);
+    setFieldVisible(sizeField,true);
+    setFieldVisible(accuracyField,true);
+    form.setAttribute('aria-label','Formulario de '+values.join(', ').toLowerCase()+' sobre escáneres 3D');
+  }
+  function selectIntent(intent){
+    var map={demo:'Demostración',demostracion:'Demostración',recomendacion:'Orientación',orientacion:'Orientación',cotizacion:'Cotización','cotización':'Cotización'};
+    var value=map[String(intent||'').toLowerCase()];
+    if(!value)return;
+    choices.forEach(function(input){input.checked=input.value===value;});
+    updateForm();
+  }
+  form.addEventListener('change',function(event){
+    if(event.target.matches('input[name="interes"]'))updateForm();
+  });
+  document.querySelectorAll('[data-mp-intent]').forEach(function(link){
+    link.addEventListener('click',function(){selectIntent(link.getAttribute('data-mp-intent'));});
+  });
+  var queryIntent=new URLSearchParams(window.location.search).get('quiero');
+  if(queryIntent)selectIntent(queryIntent);else updateForm();
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    error.textContent='';
+    var values=selected();
+    if(!values.length){hint.textContent='Selecciona una o varias opciones para continuar.';choices[0].focus();return;}
+    var invalid=form.querySelector(':invalid');
+    if(invalid){invalid.reportValidity();invalid.focus();return;}
+    var name=form.elements.nombre.value.trim().split(/\s+/)[0].replace(/[&<>"]/g,'');
+    thanks.innerHTML='<h3>¡Gracias, '+name+'!</h3><p>Tu solicitud ('+values.join(', ').toLowerCase()+') quedó preparada en esta maqueta. El formulario es demostrativo y todavía no envía información.</p><button type="button">Volver al formulario</button>';
+    form.hidden=true;
+    thanks.hidden=false;
+    thanks.querySelector('button').addEventListener('click',function(){
+      form.reset();form.hidden=false;thanks.hidden=true;error.textContent='';updateForm();
+    });
+  });
+  document.querySelectorAll('[data-demo-model]').forEach(function(link){
+    link.addEventListener('click',function(){
+      var model=form.elements.equipo_interes;
+      if(model)model.value=link.getAttribute('data-demo-model');
+      var demo=form.querySelector('input[name="interes"][value="Demostración"]');
+      if(demo){demo.checked=true;updateForm();}
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
